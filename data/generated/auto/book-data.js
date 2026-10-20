@@ -1,5 +1,5 @@
 // Auto-generated from Goodreads export CSV
-// Generated: 2026-07-08T13:25:12.401190
+// Generated: 2026-10-20T11:47:08.188501
 // Edit goodreads_library_export.csv and re-run generate_book_dataset.py to update
 
 const bookEntries = [
@@ -1657,6 +1657,102 @@ const bookEntries = [
         "sandro-veronesi",
         "italy",
         "2022"
+      ]
+    }
+  },
+  {
+    "id": "reservoir-bitches-cerda",
+    "type": "book",
+    "title": {
+      "en": "Perras de reserva",
+      "tr": "Reservoir Bitches"
+    },
+    "creator": "Dahlia de la Cerda",
+    "country": "mexico",
+    "countryLabel": {
+      "en": "Mexico",
+      "tr": "Mexico"
+    },
+    "year": "2024",
+    "readDate": null,
+    "coverUrl": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1715650335i/210678433.jpg",
+    "goodreadsUrl": "https://www.goodreads.com/book/show/210678433",
+    "bookClubUrl": null,
+    "rating": null,
+    "note": {
+      "en": "I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.",
+      "tr": "Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum."
+    },
+    "essay": {
+      "en": "<h3>Reading Note</h3><p>I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.</p>",
+      "tr": "<h3>Okuma Notu</h3><p>Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "goodreads",
+        "library",
+        "dahlia-de-la-cerda",
+        "mexico",
+        "2024"
+      ],
+      "tr": [
+        "goodreads",
+        "library",
+        "dahlia-de-la-cerda",
+        "mexico",
+        "2024"
+      ]
+    }
+  },
+  {
+    "id": "a-little-life-yanagihara",
+    "type": "book",
+    "title": {
+      "en": "A Little Life",
+      "tr": "A Little Life"
+    },
+    "creator": "Hanya Yanagihara",
+    "country": "unitedStates",
+    "countryLabel": {
+      "en": "United States",
+      "tr": "United States"
+    },
+    "year": "2015",
+    "readDate": null,
+    "coverUrl": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1446469353i/22822858.jpg",
+    "goodreadsUrl": "https://www.goodreads.com/book/show/22822858",
+    "bookClubUrl": null,
+    "rating": null,
+    "note": {
+      "en": "I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.",
+      "tr": "Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum."
+    },
+    "essay": {
+      "en": "<h3>Reading Note</h3><p>I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.</p>",
+      "tr": "<h3>Okuma Notu</h3><p>Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "goodreads",
+        "library",
+        "hanya-yanagihara",
+        "united-states",
+        "2015"
+      ],
+      "tr": [
+        "goodreads",
+        "library",
+        "hanya-yanagihara",
+        "united-states",
+        "2015"
       ]
     }
   },
@@ -3894,7 +3990,7 @@ const bookEntries = [
       "en": "France",
       "tr": "France"
     },
-    "year": "2018",
+    "year": "2013",
     "readDate": null,
     "coverUrl": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1640731147i/59963657.jpg",
     "goodreadsUrl": "https://www.goodreads.com/book/show/59963657",
@@ -3918,14 +4014,14 @@ const bookEntries = [
         "library",
         "victor-hugo",
         "france",
-        "2018"
+        "2013"
       ],
       "tr": [
         "goodreads",
         "library",
         "victor-hugo",
         "france",
-        "2018"
+        "2013"
       ]
     }
   },
@@ -6802,7 +6898,7 @@ const bookEntries = [
       "en": "Turkey",
       "tr": "Turkey"
     },
-    "year": "2012",
+    "year": "2021",
     "readDate": null,
     "coverUrl": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1628333109i/58718289.jpg",
     "goodreadsUrl": "https://www.goodreads.com/book/show/58718289",
@@ -6826,14 +6922,14 @@ const bookEntries = [
         "library",
         "sait-faik-abasiyanik",
         "turkey",
-        "2012"
+        "2021"
       ],
       "tr": [
         "goodreads",
         "library",
         "sait-faik-abasiyanik",
         "turkey",
-        "2012"
+        "2021"
       ]
     }
   },

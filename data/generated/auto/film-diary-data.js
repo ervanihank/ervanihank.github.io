@@ -10953,53 +10953,6 @@ const filmDiaryEntries = [
     }
   },
   {
-    "id": "beyaz-melek-2007",
-    "type": "film",
-    "title": {
-      "en": "Beyaz Melek",
-      "tr": "Beyaz Melek"
-    },
-    "creator": "Mahsun K\u0131rm\u0131z\u0131g\u00fcl",
-    "country": "turkey",
-    "countryLabel": {
-      "en": "Turkey",
-      "tr": "Turkey"
-    },
-    "coverUrl": "https://a.ltrbxd.com/resized/film-poster/3/4/0/6/0/34060-beyaz-melek-0-230-0-345-crop.jpg?v=d113e4a2d1",
-    "letterboxdUrl": "https://boxd.it/1qBy",
-    "year": "2007",
-    "watchedDate": "2021-03-21",
-    "note": {
-      "en": "Watched on 2021-03-21. Rated Rating not recorded.",
-      "tr": "2021-03-21 tarihinde izlendi. Puan: Rating not recorded."
-    },
-    "rating": "Rating not recorded",
-    "essay": {
-      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
-      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
-    },
-    "quotes": {
-      "en": [],
-      "tr": []
-    },
-    "tags": {
-      "en": [
-        "letterboxd",
-        "watched",
-        "mahsun-k-rm-z-g-l",
-        "turkey",
-        "2007"
-      ],
-      "tr": [
-        "letterboxd",
-        "watched",
-        "mahsun-k-rm-z-g-l",
-        "turkey",
-        "2007"
-      ]
-    }
-  },
-  {
     "id": "bolt-2008",
     "type": "film",
     "title": {
@@ -11654,6 +11607,53 @@ const filmDiaryEntries = [
         "catherine-hardwicke",
         "united-kingdom",
         "2008"
+      ]
+    }
+  },
+  {
+    "id": "white-angel-2007",
+    "type": "film",
+    "title": {
+      "en": "White Angel",
+      "tr": "White Angel"
+    },
+    "creator": "Mahsun K\u0131rm\u0131z\u0131g\u00fcl",
+    "country": "turkey",
+    "countryLabel": {
+      "en": "Turkey",
+      "tr": "Turkey"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/film-poster/3/4/0/6/0/34060-beyaz-melek-0-230-0-345-crop.jpg?v=d113e4a2d1",
+    "letterboxdUrl": "https://boxd.it/1qBy",
+    "year": "2007",
+    "watchedDate": "2021-03-21",
+    "note": {
+      "en": "Watched on 2021-03-21. Rated Rating not recorded.",
+      "tr": "2021-03-21 tarihinde izlendi. Puan: Rating not recorded."
+    },
+    "rating": "Rating not recorded",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "watched",
+        "mahsun-k-rm-z-g-l",
+        "turkey",
+        "2007"
+      ],
+      "tr": [
+        "letterboxd",
+        "watched",
+        "mahsun-k-rm-z-g-l",
+        "turkey",
+        "2007"
       ]
     }
   },
@@ -17008,53 +17008,6 @@ const filmDiaryEntries = [
     }
   },
   {
-    "id": "bridget-jones-s-diary-2001",
-    "type": "film",
-    "title": {
-      "en": "Bridget Jones's Diary",
-      "tr": "Bridget Jones's Diary"
-    },
-    "creator": "Sharon Maguire",
-    "country": "ireland",
-    "countryLabel": {
-      "en": "Ireland",
-      "tr": "Ireland"
-    },
-    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/zu/b5/8z/bj/bridget-joness-diary-1200-1200-675-675-crop-000000.jpg?v=650e176992",
-    "letterboxdUrl": "https://boxd.it/3dUWTh",
-    "year": "2001",
-    "watchedDate": "2022-09-13",
-    "note": {
-      "en": "Watched on 2022-09-13. Rated 3/5.",
-      "tr": "2022-09-13 tarihinde izlendi. Puan: 3/5."
-    },
-    "rating": "3/5",
-    "essay": {
-      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
-      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
-    },
-    "quotes": {
-      "en": [],
-      "tr": []
-    },
-    "tags": {
-      "en": [
-        "letterboxd",
-        "diary",
-        "sharon-maguire",
-        "ireland",
-        "2001"
-      ],
-      "tr": [
-        "letterboxd",
-        "diary",
-        "sharon-maguire",
-        "ireland",
-        "2001"
-      ]
-    }
-  },
-  {
     "id": "the-festival-of-troubadours-2022",
     "type": "film",
     "title": {
@@ -18510,53 +18463,6 @@ const filmDiaryEntries = [
     }
   },
   {
-    "id": "eyyvah-eyvah-2010",
-    "type": "film",
-    "title": {
-      "en": "Eyyvah Eyvah",
-      "tr": "Eyyvah Eyvah"
-    },
-    "creator": "Hakan Alg\u00fcl",
-    "country": "turkey",
-    "countryLabel": {
-      "en": "Turkey",
-      "tr": "Turkey"
-    },
-    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/sm/pa/uw/0p/glMi1UVl9bK7opFTalI7hbwCUdO-1200-1200-675-675-crop-000000.jpg?v=2d65ae0cac",
-    "letterboxdUrl": "https://boxd.it/HGo",
-    "year": "2010",
-    "watchedDate": "2023-01-09",
-    "note": {
-      "en": "Watched on 2023-01-09. Rated Rating not recorded.",
-      "tr": "2023-01-09 tarihinde izlendi. Puan: Rating not recorded."
-    },
-    "rating": "Rating not recorded",
-    "essay": {
-      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
-      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
-    },
-    "quotes": {
-      "en": [],
-      "tr": []
-    },
-    "tags": {
-      "en": [
-        "letterboxd",
-        "watched",
-        "hakan-alg-l",
-        "turkey",
-        "2010"
-      ],
-      "tr": [
-        "letterboxd",
-        "watched",
-        "hakan-alg-l",
-        "turkey",
-        "2010"
-      ]
-    }
-  },
-  {
     "id": "family-honour-1976",
     "type": "film",
     "title": {
@@ -19446,6 +19352,53 @@ const filmDiaryEntries = [
         "joe-johnston",
         "united-states",
         "1999"
+      ]
+    }
+  },
+  {
+    "id": "oh-dear-2010",
+    "type": "film",
+    "title": {
+      "en": "Oh Dear",
+      "tr": "Oh Dear"
+    },
+    "creator": "Hakan Alg\u00fcl",
+    "country": "turkey",
+    "countryLabel": {
+      "en": "Turkey",
+      "tr": "Turkey"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/sm/pa/uw/0p/glMi1UVl9bK7opFTalI7hbwCUdO-1200-1200-675-675-crop-000000.jpg?v=2d65ae0cac",
+    "letterboxdUrl": "https://boxd.it/HGo",
+    "year": "2010",
+    "watchedDate": "2023-01-09",
+    "note": {
+      "en": "Watched on 2023-01-09. Rated Rating not recorded.",
+      "tr": "2023-01-09 tarihinde izlendi. Puan: Rating not recorded."
+    },
+    "rating": "Rating not recorded",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "watched",
+        "hakan-alg-l",
+        "turkey",
+        "2010"
+      ],
+      "tr": [
+        "letterboxd",
+        "watched",
+        "hakan-alg-l",
+        "turkey",
+        "2010"
       ]
     }
   },
@@ -28147,11 +28100,11 @@ const filmDiaryEntries = [
     }
   },
   {
-    "id": "demirk-rat-bir-demokrasinin-do-u-u-1991",
+    "id": "demirkirat-1991",
     "type": "film",
     "title": {
-      "en": "Demirk\u0131rat: Bir Demokrasinin Do\u011fu\u015fu",
-      "tr": "Demirk\u0131rat: Bir Demokrasinin Do\u011fu\u015fu"
+      "en": "Demirkirat",
+      "tr": "Demirkirat"
     },
     "creator": "Can D\u00fcndar, B\u00fclent \u00c7apl\u0131",
     "country": "turkey",
@@ -37871,6 +37824,850 @@ const filmDiaryEntries = [
         "letterboxd",
         "diary",
         "unknown",
+        "2025"
+      ]
+    }
+  },
+  {
+    "id": "bridget-jones-s-diary-2001",
+    "type": "film",
+    "title": {
+      "en": "Bridget Jones's Diary",
+      "tr": "Bridget Jones's Diary"
+    },
+    "creator": "Sharon Maguire",
+    "country": "ireland",
+    "countryLabel": {
+      "en": "Ireland",
+      "tr": "Ireland"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/zu/b5/8z/bj/bridget-joness-diary-1200-1200-675-675-crop-000000.jpg?v=650e176992",
+    "letterboxdUrl": "https://boxd.it/fDWePp",
+    "year": "2001",
+    "watchedDate": "2026-08-04",
+    "note": {
+      "en": "Watched on 2026-08-04. Rated 3/5.",
+      "tr": "2026-08-04 tarihinde izlendi. Puan: 3/5."
+    },
+    "rating": "3/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "sharon-maguire",
+        "ireland",
+        "2001"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "sharon-maguire",
+        "ireland",
+        "2001"
+      ]
+    }
+  },
+  {
+    "id": "the-odyssey-2026",
+    "type": "film",
+    "title": {
+      "en": "The Odyssey",
+      "tr": "The Odyssey"
+    },
+    "creator": "Christopher Nolan",
+    "country": "unitedKingdom",
+    "countryLabel": {
+      "en": "United Kingdom",
+      "tr": "United Kingdom"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/vn/7k/d6/d7/odyssey-1200-1200-675-675-crop-000000.jpg?v=9f3eb79026",
+    "letterboxdUrl": "https://boxd.it/fFcMIX",
+    "year": "2026",
+    "watchedDate": "2026-08-05",
+    "note": {
+      "en": "Watched on 2026-08-05. Rated 4.5/5.",
+      "tr": "2026-08-05 tarihinde izlendi. Puan: 4.5/5."
+    },
+    "rating": "4.5/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I only wrote my notes for this movie in Turkish and preferred not to force an English translation. Please check the Turkish version.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Nolan o sarisin bu filme olmus mu be kankam!?</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "christopher-nolan",
+        "united-kingdom",
+        "2026"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "christopher-nolan",
+        "united-kingdom",
+        "2026"
+      ]
+    }
+  },
+  {
+    "id": "martin-eden-2019",
+    "type": "film",
+    "title": {
+      "en": "Martin Eden",
+      "tr": "Martin Eden"
+    },
+    "creator": "Pietro Marcello",
+    "country": "france",
+    "countryLabel": {
+      "en": "France",
+      "tr": "France"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/lk/fv/g0/rn/martin-eden-1200-1200-675-675-crop-000000.jpg?v=577490d2bb",
+    "letterboxdUrl": "https://boxd.it/fSL6y9",
+    "year": "2019",
+    "watchedDate": "2026-08-17",
+    "note": {
+      "en": "Watched on 2026-08-17. Rated 3.5/5.",
+      "tr": "2026-08-17 tarihinde izlendi. Puan: 3.5/5."
+    },
+    "rating": "3.5/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "pietro-marcello",
+        "france",
+        "2019"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "pietro-marcello",
+        "france",
+        "2019"
+      ]
+    }
+  },
+  {
+    "id": "tokyo-sonata-2008",
+    "type": "film",
+    "title": {
+      "en": "Tokyo Sonata",
+      "tr": "Tokyo Sonata"
+    },
+    "creator": "Kiyoshi Kurosawa",
+    "country": "japan",
+    "countryLabel": {
+      "en": "Japan",
+      "tr": "Japan"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/dc/1b/gw/rk/tokyo-1200-1200-675-675-crop-000000.jpg?v=d06ef7cee1",
+    "letterboxdUrl": "https://boxd.it/fUoATD",
+    "year": "2008",
+    "watchedDate": "2026-08-18",
+    "note": {
+      "en": "Watched on 2026-08-18. Rated 3/5.",
+      "tr": "2026-08-18 tarihinde izlendi. Puan: 3/5."
+    },
+    "rating": "3/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "kiyoshi-kurosawa",
+        "japan",
+        "2008"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "kiyoshi-kurosawa",
+        "japan",
+        "2008"
+      ]
+    }
+  },
+  {
+    "id": "hope-gap-2019",
+    "type": "film",
+    "title": {
+      "en": "Hope Gap",
+      "tr": "Hope Gap"
+    },
+    "creator": "William Nicholson",
+    "country": "unitedKingdom",
+    "countryLabel": {
+      "en": "United Kingdom",
+      "tr": "United Kingdom"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/5n/zm/ff/m3/37vBPnEHZve57abQm3HY2BeNRWm-1200-1200-675-675-crop-000000.jpg?v=b206b16d14",
+    "letterboxdUrl": "https://boxd.it/gkrPr5",
+    "year": "2019",
+    "watchedDate": "2026-09-14",
+    "note": {
+      "en": "Watched on 2026-09-14. Rated 3.5/5.",
+      "tr": "2026-09-14 tarihinde izlendi. Puan: 3.5/5."
+    },
+    "rating": "3.5/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "william-nicholson",
+        "united-kingdom",
+        "2019"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "william-nicholson",
+        "united-kingdom",
+        "2019"
+      ]
+    }
+  },
+  {
+    "id": "babygirl-2024",
+    "type": "film",
+    "title": {
+      "en": "Babygirl",
+      "tr": "Babygirl"
+    },
+    "creator": "Halina Reijn",
+    "country": "unitedStates",
+    "countryLabel": {
+      "en": "United States",
+      "tr": "United States"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/al/bn/b3/88/Babygirl-1200-1200-675-675-crop-000000.jpg?v=08a58fdca2",
+    "letterboxdUrl": "https://boxd.it/gsD9W7",
+    "year": "2024",
+    "watchedDate": "2026-09-23",
+    "note": {
+      "en": "Watched on 2026-09-23. Rated 1/5.",
+      "tr": "2026-09-23 tarihinde izlendi. Puan: 1/5."
+    },
+    "rating": "1/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "halina-reijn",
+        "united-states",
+        "2024"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "halina-reijn",
+        "united-states",
+        "2024"
+      ]
+    }
+  },
+  {
+    "id": "kirikou-and-the-sorceress-1998",
+    "type": "film",
+    "title": {
+      "en": "Kirikou and the Sorceress",
+      "tr": "Kirikou and the Sorceress"
+    },
+    "creator": "Michel Ocelot",
+    "country": "france",
+    "countryLabel": {
+      "en": "France",
+      "tr": "France"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/w7/2c/nu/9p/kirkou-1200-1200-675-675-crop-000000.jpg?v=0b02f38839",
+    "letterboxdUrl": "https://boxd.it/gsPRpF",
+    "year": "1998",
+    "watchedDate": "2026-09-23",
+    "note": {
+      "en": "Watched on 2026-09-23. Rated 5/5.",
+      "tr": "2026-09-23 tarihinde izlendi. Puan: 5/5."
+    },
+    "rating": "5/5",
+    "essay": {
+      "en": "<h3>Diary Review</h3><p>My forever favorite! Watched this time with my fav person \ud83e\udd79</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu film icin notlarimi sadece Ingilizce yazdim ve zoraki bir Turkce ceviri yapmak istemedim. Lutfen Ingilizce versiyona bakiniz.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "michel-ocelot",
+        "france",
+        "1998"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "michel-ocelot",
+        "france",
+        "1998"
+      ]
+    }
+  },
+  {
+    "id": "the-scout-2025",
+    "type": "film",
+    "title": {
+      "en": "The Scout",
+      "tr": "The Scout"
+    },
+    "creator": "Paula Andrea Gonzalez-Nasser",
+    "country": "unitedStates",
+    "countryLabel": {
+      "en": "United States",
+      "tr": "United States"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/alternative-backdrop/1/2/8/6/9/7/0/tmdb/c8O5NHc8Q5yxHZrSYAyb1bJC6TS-1200-1200-675-675-crop-000000.jpg?v=9ccefbba7d",
+    "letterboxdUrl": "https://boxd.it/guxSPh",
+    "year": "2025",
+    "watchedDate": "2026-09-25",
+    "note": {
+      "en": "Watched on 2026-09-25. Rated 3/5.",
+      "tr": "2026-09-25 tarihinde izlendi. Puan: 3/5."
+    },
+    "rating": "3/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I only wrote my notes for this movie in Turkish and preferred not to force an English translation. Please check the Turkish version.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Small talk bi film olsaydi bu film olurdu</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "paula-andrea-gonzalez-nasser",
+        "united-states",
+        "2025"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "paula-andrea-gonzalez-nasser",
+        "united-states",
+        "2025"
+      ]
+    }
+  },
+  {
+    "id": "sweet-november-2001",
+    "type": "film",
+    "title": {
+      "en": "Sweet November",
+      "tr": "Sweet November"
+    },
+    "creator": "Pat O'Connor",
+    "country": "unitedStates",
+    "countryLabel": {
+      "en": "United States",
+      "tr": "United States"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/3c/js/cq/it/sweet%20november-1200-1200-675-675-crop-000000.jpg?v=4cbe613875",
+    "letterboxdUrl": "https://boxd.it/gGdlTX",
+    "year": "2001",
+    "watchedDate": "2026-10-07",
+    "note": {
+      "en": "Watched on 2026-10-07. Rated 2/5.",
+      "tr": "2026-10-07 tarihinde izlendi. Puan: 2/5."
+    },
+    "rating": "2/5",
+    "essay": {
+      "en": "<h3>Diary Review</h3><p>Offff Sara bayyydin be karsim</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu film icin notlarimi sadece Ingilizce yazdim ve zoraki bir Turkce ceviri yapmak istemedim. Lutfen Ingilizce versiyona bakiniz.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "pat-o-connor",
+        "united-states",
+        "2001"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "pat-o-connor",
+        "united-states",
+        "2001"
+      ]
+    }
+  },
+  {
+    "id": "the-son-2002",
+    "type": "film",
+    "title": {
+      "en": "The Son",
+      "tr": "The Son"
+    },
+    "creator": "Jean-Pierre Dardenne, Luc Dardenne",
+    "country": "belgium",
+    "countryLabel": {
+      "en": "Belgium",
+      "tr": "Belgium"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/f8/nq/uj/7d/the%20son-1200-1200-675-675-crop-000000.jpg?v=4342494b48",
+    "letterboxdUrl": "https://boxd.it/gJuL2r",
+    "year": "2002",
+    "watchedDate": "2026-10-11",
+    "note": {
+      "en": "Watched on 2026-10-11. Rated 4/5.",
+      "tr": "2026-10-11 tarihinde izlendi. Puan: 4/5."
+    },
+    "rating": "4/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "jean-pierre-dardenne-luc-dardenne",
+        "belgium",
+        "2002"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "jean-pierre-dardenne-luc-dardenne",
+        "belgium",
+        "2002"
+      ]
+    }
+  },
+  {
+    "id": "thelma-louise-1991",
+    "type": "film",
+    "title": {
+      "en": "Thelma & Louise",
+      "tr": "Thelma & Louise"
+    },
+    "creator": "Ridley Scott",
+    "country": "unitedKingdom",
+    "countryLabel": {
+      "en": "United Kingdom",
+      "tr": "United Kingdom"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/j9/ki/4g/yj/thelma-louise-1200-1200-675-675-crop-000000.jpg?v=1919d897be",
+    "letterboxdUrl": "https://boxd.it/gKsdiv",
+    "year": "1991",
+    "watchedDate": "2026-10-11",
+    "note": {
+      "en": "Watched on 2026-10-11. Rated 4/5.",
+      "tr": "2026-10-11 tarihinde izlendi. Puan: 4/5."
+    },
+    "rating": "4/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "ridley-scott",
+        "united-kingdom",
+        "1991"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "ridley-scott",
+        "united-kingdom",
+        "1991"
+      ]
+    }
+  },
+  {
+    "id": "distant-2002",
+    "type": "film",
+    "title": {
+      "en": "Distant",
+      "tr": "Distant"
+    },
+    "creator": "Nuri Bilge Ceylan",
+    "country": "turkey",
+    "countryLabel": {
+      "en": "Turkey",
+      "tr": "Turkey"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/b9/1o/og/3j/uzak-1200-1200-675-675-crop-000000.jpg?v=4983629d6c",
+    "letterboxdUrl": "https://boxd.it/gLzb2X",
+    "year": "2002",
+    "watchedDate": "2026-10-12",
+    "note": {
+      "en": "Watched on 2026-10-12. Rated 4/5.",
+      "tr": "2026-10-12 tarihinde izlendi. Puan: 4/5."
+    },
+    "rating": "4/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "nuri-bilge-ceylan",
+        "turkey",
+        "2002"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "nuri-bilge-ceylan",
+        "turkey",
+        "2002"
+      ]
+    }
+  },
+  {
+    "id": "the-reader-2008",
+    "type": "film",
+    "title": {
+      "en": "The Reader",
+      "tr": "The Reader"
+    },
+    "creator": "Stephen Daldry",
+    "country": "germany",
+    "countryLabel": {
+      "en": "Germany",
+      "tr": "Germany"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/d9/nk/ko/i2/the-reader-1200-1200-675-675-crop-000000.jpg?v=46c3a988a2",
+    "letterboxdUrl": "https://boxd.it/20Dq",
+    "year": "2008",
+    "watchedDate": "2026-10-12",
+    "note": {
+      "en": "Watched on 2026-10-12. Rated Rating not recorded.",
+      "tr": "2026-10-12 tarihinde izlendi. Puan: Rating not recorded."
+    },
+    "rating": "Rating not recorded",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "watched",
+        "stephen-daldry",
+        "germany",
+        "2008"
+      ],
+      "tr": [
+        "letterboxd",
+        "watched",
+        "stephen-daldry",
+        "germany",
+        "2008"
+      ]
+    }
+  },
+  {
+    "id": "billy-elliot-2000",
+    "type": "film",
+    "title": {
+      "en": "Billy Elliot",
+      "tr": "Billy Elliot"
+    },
+    "creator": "Stephen Daldry",
+    "country": "france",
+    "countryLabel": {
+      "en": "France",
+      "tr": "France"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/ei/td/su/6y/billy-elliot-1200-1200-675-675-crop-000000.jpg?v=da7078a163",
+    "letterboxdUrl": "https://boxd.it/gMx0yN",
+    "year": "2000",
+    "watchedDate": "2026-10-13",
+    "note": {
+      "en": "Watched on 2026-10-13. Rated 4.5/5.",
+      "tr": "2026-10-13 tarihinde izlendi. Puan: 4.5/5."
+    },
+    "rating": "4.5/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "stephen-daldry",
+        "france",
+        "2000"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "stephen-daldry",
+        "france",
+        "2000"
+      ]
+    }
+  },
+  {
+    "id": "iron-boy-2026",
+    "type": "film",
+    "title": {
+      "en": "Iron Boy",
+      "tr": "Iron Boy"
+    },
+    "creator": "Louis Clichy",
+    "country": "france",
+    "countryLabel": {
+      "en": "France",
+      "tr": "France"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/alternative-backdrop/8/5/1/7/4/7/tmdb/3e0Lzs4vDSHjRULFw6vPI4jyHd6-1200-1200-675-675-crop-000000.jpg?v=7466dfe5fb",
+    "letterboxdUrl": "https://boxd.it/gMJXkz",
+    "year": "2026",
+    "watchedDate": "2026-10-14",
+    "note": {
+      "en": "Watched on 2026-10-14. Rated 4.5/5.",
+      "tr": "2026-10-14 tarihinde izlendi. Puan: 4.5/5."
+    },
+    "rating": "4.5/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "louis-clichy",
+        "france",
+        "2026"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "louis-clichy",
+        "france",
+        "2026"
+      ]
+    }
+  },
+  {
+    "id": "the-devils-1971",
+    "type": "film",
+    "title": {
+      "en": "The Devils",
+      "tr": "The Devils"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": "https://m.media-amazon.com/images/M/MV5BMTU0MDhkNGMtOGU5ZC00ZThlLWE5YmItNWVkZDY4MzY2ZDJjXkEyXkFqcGc@._V1_.jpg",
+    "letterboxdUrl": "https://boxd.it/gOs2rd",
+    "year": "1971",
+    "watchedDate": "2026-10-16",
+    "note": {
+      "en": "Watched on 2026-10-16. Rated 4/5.",
+      "tr": "2026-10-16 tarihinde izlendi. Puan: 4/5."
+    },
+    "rating": "4/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "1971"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "1971"
+      ]
+    }
+  },
+  {
+    "id": "amadeus-1984",
+    "type": "film",
+    "title": {
+      "en": "Amadeus",
+      "tr": "Amadeus"
+    },
+    "creator": "Milo\u0161 Forman",
+    "country": "unitedStates",
+    "countryLabel": {
+      "en": "United States",
+      "tr": "United States"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/sm/upload/93/25/ds/ar/amadeus-1200-1200-675-675-crop-000000.jpg?v=6c64f3c798",
+    "letterboxdUrl": "https://boxd.it/gRXGOF",
+    "year": "1984",
+    "watchedDate": "2026-10-19",
+    "note": {
+      "en": "Watched on 2026-10-19. Rated 3.5/5.",
+      "tr": "2026-10-19 tarihinde izlendi. Puan: 3.5/5."
+    },
+    "rating": "3.5/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "milo-forman",
+        "united-states",
+        "1984"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "milo-forman",
+        "united-states",
+        "1984"
+      ]
+    }
+  },
+  {
+    "id": "gazelle-2025",
+    "type": "film",
+    "title": {
+      "en": "Gazelle",
+      "tr": "Gazelle"
+    },
+    "creator": "Nadir Sar\u0131bacak, Samy Pioneer",
+    "country": "unitedStates",
+    "countryLabel": {
+      "en": "United States",
+      "tr": "United States"
+    },
+    "coverUrl": "https://a.ltrbxd.com/resized/film-poster/1/4/1/1/7/9/8/1411798-gazelle-2025-0-230-0-345-crop.jpg?v=635ecfaaf8",
+    "letterboxdUrl": "https://boxd.it/XeJm",
+    "year": "2025",
+    "watchedDate": "2026-10-20",
+    "note": {
+      "en": "Watched on 2026-10-20. Rated Rating not recorded.",
+      "tr": "2026-10-20 tarihinde izlendi. Puan: Rating not recorded."
+    },
+    "rating": "Rating not recorded",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "watched",
+        "nadir-sar-bacak-samy-pioneer",
+        "united-states",
+        "2025"
+      ],
+      "tr": [
+        "letterboxd",
+        "watched",
+        "nadir-sar-bacak-samy-pioneer",
+        "united-states",
         "2025"
       ]
     }
