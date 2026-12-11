@@ -10,7 +10,7 @@ const translations = {
     backToHome: "Back to Homepage",
     bookClubTitle: "Book Club",
     bookClubIntro:
-      "What began in 2023 as a small gathering of three friends has grown into a book club that now stretches across countries and time zones. For more than three years, we have kept reading and talking together. Along the way, our circle expanded, and today it includes Berfin, Zeyneb, Seda, Zeynep, Rana, and me. We are always happy to welcome curious readers who love books as much as we do.",
+      "What began in 2023 as a small gathering of three friends has grown into a book club that now stretches across countries and time zones. For more than three years, we have kept reading and talking together. Along the way, our circle expanded, and today it includes Berfin, Zeyneb, Seda, Zeynep, Rana, Aslı, and me. We are always happy to welcome curious readers who love books as much as we do.",
     moderatorLabel: "Moderator",
     authorLabel: "Author",
     dateLabel: "Date",
@@ -39,7 +39,7 @@ const translations = {
     backToHome: "Ana Sayfaya Dön",
     bookClubTitle: "Kitap Kulübü",
     bookClubIntro:
-      "2023'te üç arkadaşın küçük bir buluşması olarak başlayan bu kitap kulübü, zamanla ülkeleri ve saat dilimlerini aşan bir okuma çevresine dönüştü. Üç yılı aşkın süredir birlikte okumaya ve kitaplar üzerine konuşmaya devam ediyoruz. Zamanla aramıza katılan dostlarla bugün bu yolculuğu Berfin, Zeyneb, Seda, Zeynep, Rana ve ben sürdürüyoruz. Kitaplardan bizim kadar keyif alan meraklı okurlara kapımız her zaman açık.",
+      "2023'te üç arkadaşın küçük bir buluşması olarak başlayan bu kitap kulübü, zamanla ülkeleri ve saat dilimlerini aşan bir okuma çevresine dönüştü. Üç yılı aşkın süredir birlikte okumaya ve kitaplar üzerine konuşmaya devam ediyoruz. Zamanla aramıza katılan dostlarla bugün bu yolculuğu Berfin, Zeyneb, Seda, Zeynep, Rana, Aslı ve ben sürdürüyoruz. Kitaplardan bizim kadar keyif alan meraklı okurlara kapımız her zaman açık.",
     moderatorLabel: "Moderator",
     authorLabel: "Yazar",
     dateLabel: "Tarih",
@@ -296,6 +296,13 @@ function resolveBookEntryForClubItem(entry, bookLookup) {
 }
 
 function formatBookClubDate(value) {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value || "")) {
+    return new Intl.DateTimeFormat(state.lang, {
+      dateStyle: "long",
+      timeZone: "UTC",
+    }).format(new Date(value));
+  }
+
   const parsed = parseBookClubDate(value);
   if (!parsed) {
     return (value || "").trim() || t("noDate");
@@ -308,6 +315,11 @@ function parseBookClubDate(value) {
   const raw = (value || "").trim();
   if (!raw) {
     return null;
+  }
+
+  const isoDate = raw.match(/^(\d{4})-(\d{2})-\d{2}$/);
+  if (isoDate) {
+    return { monthNumber: Number(isoDate[2]), year: Number(isoDate[1]) };
   }
 
   const dotDateMatch = raw.match(/^(\d{1,2})[.\/-](\d{1,2})[.\/-](\d{4})$/);
@@ -407,33 +419,28 @@ function renderBookClubPage() {
       const linkedBookHtml = linkedBookHref
         ? `<p class="journal-meta"><a class="bookclub-book-button" href="${linkedBookHref}">${t("openBookPageLabel")}</a></p>`
         : "";
-      const innerHtml = `
+      const notesHref = `bookclub-notes.html?entry=${encodeURIComponent(entry.slug || "entry")}`;
+      const titleHtml = entry.isReadingHabits
+        ? t("readingHabitsLabel")
+        : `<a class="bookclub-entry-link" href="${notesHref}" aria-label="${t("openNotesLabel")}: ${displayTitle}">${displayTitle}</a>`;
+      return `
         <article class="bookclub-entry">
           ${photoHtml}
           <div class="bookclub-entry-body">
             <div class="bookclub-entry-header">
-              <h3>${displayTitle}</h3>
+              <h3>${titleHtml}</h3>
               ${parsedDate ? fancyDate : ""}
             </div>
-            ${authorLine}
             ${parsedDate ? "" : fancyDate}
-            ${moderatorLine}
+            <div class="bookclub-entry-credits">
+              ${authorLine}
+              ${moderatorLine}
+            </div>
             ${description}
             ${relatedBooks}
             ${linkedBookHtml}
           </div>
         </article>
-      `;
-
-      if (entry.isReadingHabits) {
-        return innerHtml.replace(`<h3>${displayTitle}</h3>`, `<h3>${t("readingHabitsLabel")}</h3>`);
-      }
-
-      const href = `bookclub-notes.html?entry=${encodeURIComponent(entry.slug || "entry")}`;
-      return `
-        <a class="bookclub-entry-link" href="${href}" aria-label="${t("openNotesLabel")}: ${displayTitle}">
-          ${innerHtml}
-        </a>
       `;
     })
     .join("");

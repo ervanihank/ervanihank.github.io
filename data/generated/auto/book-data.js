@@ -1,8 +1,104 @@
 // Auto-generated from Goodreads export CSV
-// Generated: 2026-10-20T11:47:08.188501
+// Generated: 2026-12-11T18:22:16.337614
 // Edit goodreads_library_export.csv and re-run generate_book_dataset.py to update
 
 const bookEntries = [
+  {
+    "id": "east-of-eden-steinbeck",
+    "type": "book",
+    "title": {
+      "en": "East of Eden",
+      "tr": "East of Eden"
+    },
+    "creator": "John Steinbeck",
+    "country": "unitedStates",
+    "countryLabel": {
+      "en": "United States",
+      "tr": "United States"
+    },
+    "year": "2002",
+    "readDate": "2026/12/11",
+    "coverUrl": "assets/images/covers/books/East of Eden.jpg",
+    "goodreadsUrl": "https://www.goodreads.com/book/show/4406",
+    "bookClubUrl": null,
+    "rating": "5/5",
+    "note": {
+      "en": "I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.",
+      "tr": "Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum."
+    },
+    "essay": {
+      "en": "<h3>Reading Note</h3><p>I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.</p>",
+      "tr": "<h3>Okuma Notu</h3><p>Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "goodreads",
+        "library",
+        "john-steinbeck",
+        "united-states",
+        "2002"
+      ],
+      "tr": [
+        "goodreads",
+        "library",
+        "john-steinbeck",
+        "united-states",
+        "2002"
+      ]
+    }
+  },
+  {
+    "id": "like-water-for-chocolate-esquivel",
+    "type": "book",
+    "title": {
+      "en": "Like Water for Chocolate",
+      "tr": "Like Water for Chocolate"
+    },
+    "creator": "Laura Esquivel",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "year": "1993",
+    "readDate": "2026/11/01",
+    "coverUrl": "assets/images/covers/books/like-water-for-chocolate.jpg",
+    "goodreadsUrl": "https://www.goodreads.com/book/show/6952",
+    "bookClubUrl": null,
+    "rating": "2.5/5",
+    "note": {
+      "en": "I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.",
+      "tr": "Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum."
+    },
+    "essay": {
+      "en": "<h3>Reading Note</h3><p>I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.</p>",
+      "tr": "<h3>Okuma Notu</h3><p>Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "goodreads",
+        "library",
+        "laura-esquivel",
+        "unknown",
+        "1993"
+      ],
+      "tr": [
+        "goodreads",
+        "library",
+        "laura-esquivel",
+        "unknown",
+        "1993"
+      ]
+    }
+  },
   {
     "id": "bahcivan-ve-olum-gospodinov",
     "type": "book",
@@ -1657,6 +1753,54 @@ const bookEntries = [
         "sandro-veronesi",
         "italy",
         "2022"
+      ]
+    }
+  },
+  {
+    "id": "kolera-gunlerinde-ask-márquez",
+    "type": "book",
+    "title": {
+      "en": "Love in the Time of Cholera",
+      "tr": "Kolera Günlerinde Aşk"
+    },
+    "creator": "Gabriel García Márquez",
+    "country": "colombia",
+    "countryLabel": {
+      "en": "Colombia",
+      "tr": "Colombia"
+    },
+    "year": "2010",
+    "readDate": null,
+    "coverUrl": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1444672321i/8715563.jpg",
+    "goodreadsUrl": "https://www.goodreads.com/book/show/8715563",
+    "bookClubUrl": null,
+    "rating": "3/5",
+    "note": {
+      "en": "I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.",
+      "tr": "Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum."
+    },
+    "essay": {
+      "en": "<h3>Reading Note</h3><p>I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.</p>",
+      "tr": "<h3>Okuma Notu</h3><p>Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "goodreads",
+        "library",
+        "gabriel-garcía-márquez",
+        "colombia",
+        "2010"
+      ],
+      "tr": [
+        "goodreads",
+        "library",
+        "gabriel-garcía-márquez",
+        "colombia",
+        "2010"
       ]
     }
   },
@@ -3400,54 +3544,6 @@ const bookEntries = [
         "roald-dahl",
         "norway",
         "2009"
-      ]
-    }
-  },
-  {
-    "id": "kolera-gunlerinde-ask-márquez",
-    "type": "book",
-    "title": {
-      "en": "Love in the Time of Cholera",
-      "tr": "Kolera Günlerinde Aşk"
-    },
-    "creator": "Gabriel García Márquez",
-    "country": "colombia",
-    "countryLabel": {
-      "en": "Colombia",
-      "tr": "Colombia"
-    },
-    "year": "2010",
-    "readDate": null,
-    "coverUrl": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1444672321i/8715563.jpg",
-    "goodreadsUrl": "https://www.goodreads.com/book/show/8715563",
-    "bookClubUrl": null,
-    "rating": "3/5",
-    "note": {
-      "en": "I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.",
-      "tr": "Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum."
-    },
-    "essay": {
-      "en": "<h3>Reading Note</h3><p>I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.</p>",
-      "tr": "<h3>Okuma Notu</h3><p>Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum.</p>"
-    },
-    "quotes": {
-      "en": [],
-      "tr": []
-    },
-    "tags": {
-      "en": [
-        "goodreads",
-        "library",
-        "gabriel-garcía-márquez",
-        "colombia",
-        "2010"
-      ],
-      "tr": [
-        "goodreads",
-        "library",
-        "gabriel-garcía-márquez",
-        "colombia",
-        "2010"
       ]
     }
   },

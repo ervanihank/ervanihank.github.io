@@ -36,6 +36,19 @@
             <p data-i18n="journalIntro">
               Search this archive by country, author or director, rating, publication or release year, and read or watch year.
             </p>
+            <section id="archive-year-stats" class="archive-year-stats" aria-labelledby="archive-stats-heading" hidden>
+              <h2 id="archive-stats-heading" class="archive-stats-heading" data-i18n="archiveYearTitle">My year in pages &amp; scenes</h2>
+              <table class="archive-stats-table" aria-labelledby="archive-stats-heading">
+                <thead>
+                  <tr>
+                    <th scope="col" data-i18n="archiveYearColumn">Year</th>
+                    <th scope="col"><span aria-hidden="true">📖</span> <span data-i18n="archiveBooks">Books</span></th>
+                    <th scope="col"><span aria-hidden="true">🎞️</span> <span data-i18n="archiveFilms">Movies</span></th>
+                  </tr>
+                </thead>
+                <tbody id="archive-stats-years"></tbody>
+              </table>
+            </section>
           </section>
 
           <section class="section section-reveal" id="journal-library">
@@ -83,8 +96,27 @@
                   <span id="filter-activity-label" data-i18n="filterActivityYearLabel">Watched / Read Year</span>
                   <select id="filter-activity-year" class="search-box"></select>
                 </label>
+                <label class="filter-field">
+                  <span data-i18n="sortArchive">Sort by</span>
+                  <select id="archive-sort" class="search-box">
+                    <option value="grouped" data-i18n="sortGrouped">By country and creator</option>
+                    <option value="newest" data-i18n="sortNewest">Newest first</option>
+                    <option value="oldest" data-i18n="sortOldest">Oldest first</option>
+                    <option value="highest" data-i18n="sortHighest">Highest rating</option>
+                    <option value="lowest" data-i18n="sortLowest">Lowest rating</option>
+                    <option value="az" data-i18n="sortAz">Title A–Z</option>
+                    <option value="za" data-i18n="sortZa">Title Z–A</option>
+                  </select>
+                </label>
               </div>
             </div>
+          </section>
+
+          <section class="section" id="combined-shelf" hidden>
+            <div class="section-heading">
+              <h2 data-i18n="filterScopeAll">All entries</h2>
+            </div>
+            <div id="combined-shelf-grid" class="journal-grid" aria-live="polite"></div>
           </section>
 
           <section class="section section-reveal" id="film-shelf">

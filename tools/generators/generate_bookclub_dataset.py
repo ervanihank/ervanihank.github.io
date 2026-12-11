@@ -2,6 +2,7 @@
 """Generate bookclub-data.js from the imported book club CSV."""
 
 import csv
+from datetime import date as calendar_date
 import json
 import re
 import unicodedata
@@ -256,6 +257,9 @@ def date_to_sort_key(date_str):
     value = (date_str or "").strip()
     if not value:
         return ""
+
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        return calendar_date.fromisoformat(value).isoformat()
 
     # dd.mm.yy or dd.mm.yyyy
     m = re.match(r"^(\d{1,2})\.(\d{1,2})\.(\d{2,4})$", value)
@@ -512,7 +516,15 @@ def normalize_row(row, meta_cache, book_lookup):
 
     sort_key = date_to_sort_key(date)
     photo_url = resolve_photo_url(book, date)
-    english_title, authors = resolve_book_metadata(book, meta_cache, book_lookup)
+    english_title = (row.get("English Title") or "").strip()
+    author = (row.get("Author") or "").strip()
+    photo_filename = (row.get("Photo Filename") or "").strip()
+    if english_title and author:
+        authors = [author]
+    else:
+        found_title, found_authors = resolve_book_metadata(book, meta_cache, book_lookup)
+        english_title = english_title or found_title
+        authors = [author] if author else found_authors
 
     normalized = {
         "book": book,
@@ -530,7 +542,7 @@ def normalize_row(row, meta_cache, book_lookup):
 
     canonical_key = BOOK_TITLE_ALIASES.get(normalize_text(book), normalize_text(book))
     canonical = BOOKCLUB_CANONICAL.get(canonical_key)
-    if canonical:
+    if canonical and not (row.get("English Title") or row.get("Author") or photo_filename):
         normalized["book"] = canonical["book"]
         normalized["englishTitle"] = canonical["englishTitle"]
         normalized["authors"] = canonical["authors"]
@@ -543,6 +555,11 @@ def normalize_row(row, meta_cache, book_lookup):
             or resolve_photo_url(normalized["book"], normalized["date"])
         )
         normalized["slug"] = re.sub(r"[^a-z0-9]+", "-", normalize_text(normalized["book"])).strip("-") or "entry"
+
+    if photo_filename:
+        if Path(photo_filename).name != photo_filename or not (PHOTO_DIR / photo_filename).is_file():
+            raise ValueError(f"Photo for {book} not found in {PHOTO_DIR}: {photo_filename}")
+        normalized["photoUrl"] = f"assets/images/bookclub/{photo_filename}"
 
     return normalized
 

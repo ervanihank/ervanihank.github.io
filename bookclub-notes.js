@@ -12,6 +12,7 @@ const translations = {
     authorLabel: "Author",
     moderatorLabel: "Moderator",
     dateLabel: "Date",
+    meetingPhoto: "Book club meeting for",
     noModerator: "Open moderator",
     footerText: "Last updated in 2026-04-04",
   },
@@ -28,6 +29,7 @@ const translations = {
     authorLabel: "Yazar",
     moderatorLabel: "Moderatör",
     dateLabel: "Tarih",
+    meetingPhoto: "Kitap kulübü buluşması",
     noModerator: "Moderatör açık",
     footerText: "Son güncelleme: 2026-04-04",
   },
@@ -105,6 +107,13 @@ function normalizeLetters(value) {
 }
 
 function formatBookClubDate(value) {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value || "")) {
+    return new Intl.DateTimeFormat(state.lang, {
+      dateStyle: "long",
+      timeZone: "UTC",
+    }).format(new Date(value));
+  }
+
   const raw = (value || "").trim();
   if (!raw) {
     return "";
@@ -181,6 +190,13 @@ function renderNotesHeader() {
     `${t("moderatorLabel")}: ${entry.moderator || t("noModerator")}`,
   ].filter(Boolean);
   meta.textContent = metaParts.join(" • ");
+
+  const photo = document.querySelector("#notes-photo");
+  if (entry.photoUrl) {
+    photo.src = entry.photoUrl;
+    photo.alt = `${t("meetingPhoto")} — ${displayTitle}`;
+    photo.hidden = false;
+  }
 }
 
 document.querySelectorAll(".lang-button").forEach((button) => {

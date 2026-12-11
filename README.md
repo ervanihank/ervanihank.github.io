@@ -110,6 +110,20 @@ The update script will pick the latest one.
 
 ## Manual Additions
 
+### Book Club Meetings
+
+Open [bookclub.csv](data/imports/bookclub/bookclub.csv) in Excel or Numbers and add a row at the bottom.
+Keep the column headers and save it as **CSV UTF-8**.
+
+- **Kitap**, **English Title**, **Author**, and **Moderatör** are the Turkish title, English title, author, and moderator.
+- Enter **Tarih** as `YYYY-MM-DD` and keep the column formatted as text. The website formats the date in the selected language and puts the newest meeting first.
+- For a photo, copy it into `assets/images/bookclub/` and enter its filename in **Photo Filename**. Leave the cell blank for a meeting without a photo.
+- **Nobel**, **Puan**, and **Katilimcilar** are optional.
+
+After saving, run `./update_site_data.sh --bookclub-only` from the website folder and refresh the local preview. The command rebuilds the book club timeline and homepage from the CSV.
+
+### Archive Entries
+
 Edit:
 
 - `data/manual/manual-data.json`

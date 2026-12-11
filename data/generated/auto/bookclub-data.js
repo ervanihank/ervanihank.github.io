@@ -315,6 +315,51 @@ const bookClubEntries = [
     "slug": "gorme-bicimleri"
   },
   {
+    "book": "Mülksüzler",
+    "englishTitle": "The Dispossessed",
+    "authors": [
+      "Ursula K. Le Guin"
+    ],
+    "date": "2026-09-27",
+    "sortKey": "2026-09-27",
+    "moderator": "Seda",
+    "nobel": "",
+    "rating": "",
+    "participants": "",
+    "photoUrl": null,
+    "slug": "mulksuzler"
+  },
+  {
+    "book": "Günden Kalanlar",
+    "englishTitle": "The Remains of the Day",
+    "authors": [
+      "Kazuo Ishiguro"
+    ],
+    "date": "2026-11-07",
+    "sortKey": "2026-11-07",
+    "moderator": "Berfin",
+    "nobel": "",
+    "rating": "",
+    "participants": "",
+    "photoUrl": "assets/images/bookclub/gunden_kalanlar.jpeg",
+    "slug": "gunden-kalanlar"
+  },
+  {
+    "book": "Acı Çikolata",
+    "englishTitle": "Like Water for Chocolate",
+    "authors": [
+      "Laura Esquivel"
+    ],
+    "date": "2026-12-05",
+    "sortKey": "2026-12-05",
+    "moderator": "Zeynep",
+    "nobel": "",
+    "rating": "",
+    "participants": "",
+    "photoUrl": "assets/images/bookclub/aci_cikolata.jpeg",
+    "slug": "aci-cikolata"
+  },
+  {
     "book": "Okuma Alışkanlıkları",
     "englishTitle": "Reading Habits",
     "authors": [],

@@ -770,7 +770,18 @@ def main():
         with ThreadPoolExecutor(max_workers=4) as pool:
             future_map = {pool.submit(resolve_metadata, item): (item["name"].lower(), item["year"]) for item in pending_values}
             for future in as_completed(future_map):
-                metadata[future_map[future]] = future.result()
+                key = future_map[future]
+                director, code, label, cover = future.result()
+                previous = existing_lookup.get(key, {})
+                if code == "unknown" and previous.get("country") not in (None, "unknown"):
+                    code = previous["country"]
+                    label = previous.get("countryLabel", {}).get("en") or label
+                metadata[key] = (
+                    previous.get("creator") or director if director == "Unknown" else director,
+                    code,
+                    label,
+                    cover or previous.get("coverUrl"),
+                )
 
     entries = build_entries(films, reviews, metadata)
     OUT.parent.mkdir(parents=True, exist_ok=True)

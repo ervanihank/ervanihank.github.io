@@ -39,6 +39,18 @@ const translations = {
     timelinePsychology: "Bachelor's in Psychology",
     publicationTitle: "Selected Publications",
     researchPageTitle: "Research",
+    researchPageLede: "I study how people learn and how educational systems can use data to support them.",
+    researchPageMethods: "My work brings together learning analytics, psychometrics, and experimental design, from individual decisions to statewide education data.",
+    researchPageNav: "On this page",
+    researchOutputs: "Publications",
+    researchProjects: "Projects & theses",
+    cvPageLabel: "Curriculum Vitae",
+    cvPrint: "Print or save as PDF",
+    researchViewCv: "View CV",
+    researchEducationData: "Education data & school improvement",
+    researchDigitalLearning: "Digital learning & assessment",
+    researchAcknowledged: "Acknowledged contribution · 2025",
+    researchInPreparation: "Report in preparation · 2026 résumé",
     researchPageIntro: "Here are my projects with links to full papers and dissertations.",
     journalHomeTitle: "Personal Archive",
     journalExplore: "Go to My Full Archive",
@@ -75,6 +87,22 @@ const translations = {
     latestBooksOpen: "Go to Full Book Library",
     latestBooksEmpty: "No books found yet.",
     journalPageTitle: "Personal Archive",
+    sortArchive: "Sort by",
+    archiveYearTitle: "My year in pages & scenes",
+    sortGrouped: "By country and creator",
+    sortNewest: "Newest first",
+    sortOldest: "Oldest first",
+    sortHighest: "Highest rating",
+    sortLowest: "Lowest rating",
+    sortAz: "Title A–Z",
+    sortZa: "Title Z–A",
+    archiveYearColumn: "Year",
+    archiveBooks: "Books",
+    archiveFilms: "Movies",
+    archiveBookTally: "I read {count} book",
+    archiveBooksTally: "I read {count} books",
+    archiveFilmTally: "I watched {count} movie",
+    archiveFilmsTally: "I watched {count} movies",
     journalIntro:
       "Explore my archive by country, author or director, rating, publication or release year, and read or watch year.",
     countryFilterAria: "Filter journal entries by country",
@@ -173,6 +201,18 @@ const translations = {
     timelinePsychology: "Psikoloji Lisansı",
     publicationTitle: "Seçili Yayınlar",
     researchPageTitle: "Araştırma",
+    researchPageLede: "İnsanların nasıl öğrendiğini ve eğitim sistemlerinin öğrenmeyi desteklemek için veriden nasıl yararlanabileceğini inceliyorum.",
+    researchPageMethods: "Çalışmalarım, bireysel kararlardan eyalet düzeyindeki eğitim verilerine uzanan bir alanda öğrenme analitiğini, psikometriyi ve deney tasarımını bir araya getiriyor.",
+    researchPageNav: "Bu sayfada",
+    researchOutputs: "Yayınlar",
+    researchProjects: "Projeler ve tezler",
+    cvPageLabel: "Özgeçmiş",
+    cvPrint: "Yazdır veya PDF olarak kaydet",
+    researchViewCv: "Özgeçmiş",
+    researchEducationData: "Eğitim verileri ve okul gelişimi",
+    researchDigitalLearning: "Dijital öğrenme ve değerlendirme",
+    researchAcknowledged: "Teşekkür bölümünde belirtilen katkı · 2025",
+    researchInPreparation: "Hazırlık aşamasındaki rapor · 2026 özgeçmişi",
     researchPageIntro: "Burada projelerimi, tam makale ve tez bağlantılarıyla bulabilirsin.",
     journalHomeTitle: "Kişisel Arşivim",
     journalExplore: "Tam Arşivime Git",
@@ -209,6 +249,22 @@ const translations = {
     latestBooksOpen: "Tüm Kitap Kütüphanesine Git",
     latestBooksEmpty: "Henüz kitap bulunmuyor.",
     journalPageTitle: "Kişisel Arşivim",
+    sortArchive: "Sırala",
+    archiveYearTitle: "Sayfalar ve karelerle yılım",
+    sortGrouped: "Ülke ve yazara/yönetmene göre",
+    sortNewest: "En yeniden eskiye",
+    sortOldest: "En eskiden yeniye",
+    sortHighest: "En yüksek puan",
+    sortLowest: "En düşük puan",
+    sortAz: "Başlık A–Z",
+    sortZa: "Başlık Z–A",
+    archiveYearColumn: "Yıl",
+    archiveBooks: "Kitaplar",
+    archiveFilms: "Filmler",
+    archiveBookTally: "{count} kitap okudum",
+    archiveBooksTally: "{count} kitap okudum",
+    archiveFilmTally: "{count} film izledim",
+    archiveFilmsTally: "{count} film izledim",
     journalIntro:
       "Bu arşivi ülke, yazar ya da yönetmen, puan, yayın ya da vizyon yılı ve okuma ya da izleme yılına göre keşfedebilirsin.",
     countryFilterAria: "Günlük kayıtlarını ülkeye göre filtrele",
@@ -374,6 +430,7 @@ const state = {
   searchQuery: "",
   creatorQuery: "",
   libraryScope: "all",
+  archiveSortByScope: { all: "grouped", book: "grouped", film: "grouped" },
   minRating: "",
   releaseYear: "",
   activityYear: "",
@@ -943,6 +1000,13 @@ function escapeHtml(value) {
 }
 
 function formatBookClubDate(value) {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value || "")) {
+    return new Intl.DateTimeFormat(state.lang, {
+      dateStyle: "long",
+      timeZone: "UTC",
+    }).format(new Date(value));
+  }
+
   const raw = (value || "").trim();
   const monthNames = state.lang === "tr" ? turkishMonthNames : englishMonthNames;
   if (!raw) {
@@ -987,7 +1051,7 @@ function buildCoverMarkup(type, title, coverUrl) {
   return `<div class="entry-cover-wrap"><div class="entry-cover is-placeholder ${safeType}-placeholder" aria-hidden="true">${coverPlaceholderSvg(safeType)}</div></div>`;
 }
 
-function buildEntryCard(entry) {
+function buildEntryCard(entry, showCreator = false) {
   const card = document.createElement("article");
   card.className = "entry-card";
 
@@ -1008,12 +1072,14 @@ function buildEntryCard(entry) {
       ${coverMarkup}
       <p class="entry-type">${entry.type === "film" ? t("entryFilm") : t("entryBook")}</p>
       <h4>${displayTitle}</h4>
+      ${showCreator ? '<p class="journal-meta entry-card-creator"></p>' : ""}
       <p class="journal-meta">${entry.year}</p>
       <p class="journal-meta">${ratingValue}</p>
       <p class="journal-meta">${dateLabel}: ${dateValue}</p>
     </a>
   `;
 
+  if (showCreator) card.querySelector(".entry-card-creator").textContent = entry.creator;
   const link = card.querySelector("a");
   if (link) {
     link.addEventListener("click", () => {
@@ -1212,7 +1278,75 @@ function renderCountryMap(entries) {
   });
 }
 
-function renderShelf(type, gridSelector, contextSelector) {
+function archiveDate(entry) {
+  // Letterboxd's watched.csv date records when the film was marked as watched.
+  if (entry.type === "film" && entry.tags?.en?.includes("watched")) return null;
+  const value = entry.type === "film" ? entry.watchedDate : entry.readDate;
+  const normalized = (value || "").replaceAll("/", "-");
+  return /^\d{4}-\d{2}-\d{2}$/.test(normalized) ? normalized : null;
+}
+
+function compareArchiveEntries(a, b, mode) {
+  const byTitle = getLocalizedEntryTitle(a).localeCompare(getLocalizedEntryTitle(b), state.lang);
+  if (mode === "az" || mode === "za") {
+    return mode === "az" ? byTitle : -byTitle;
+  }
+
+  const isDate = mode === "newest" || mode === "oldest";
+  const valueA = isDate ? archiveDate(a) : parseEntryRating(a);
+  const valueB = isDate ? archiveDate(b) : parseEntryRating(b);
+  if (valueA === valueB) return byTitle;
+  if (valueA === null) return 1;
+  if (valueB === null) return -1;
+
+  const ascending = mode === "oldest" || mode === "lowest";
+  const comparison = valueA < valueB ? -1 : 1;
+  return ascending ? comparison : -comparison;
+}
+
+function renderArchiveYearStats() {
+  const currentYear = new Date().getFullYear();
+  const number = new Intl.NumberFormat(state.lang);
+  const firstArchiveYear = 2026;
+  const years = new Map(Array.from({ length: currentYear - firstArchiveYear + 1 }, (_, index) => [
+    String(currentYear - index), { book: 0, film: 0 },
+  ]));
+  for (const entry of journalEntries) {
+    const counts = years.get(archiveDate(entry)?.slice(0, 4));
+    if (counts) counts[entry.type] += 1;
+  }
+
+  const maxCount = Math.max(1, ...Array.from(years.values(), ({ book, film }) => Math.max(book, film)));
+  const rows = Array.from(years, ([year, counts]) => {
+    const row = document.createElement("tr");
+    row.innerHTML = `<th scope="row">${year}</th>`;
+    for (const [type, label] of [["book", "Book"], ["film", "Film"]]) {
+      const cell = row.insertCell();
+      const count = counts[type];
+      cell.className = `archive-stat archive-stat-${type}`;
+      const tally = t(`archive${label}${count === 1 ? "" : "s"}Tally`);
+      const [before, after] = tally.split("{count}");
+      cell.innerHTML = `<span>${before}<strong>${number.format(count)}</strong>${after}</span><span class="archive-stat-track" aria-hidden="true"><span style="width: ${count * 100 / maxCount}%"></span></span>`;
+    }
+    return row;
+  });
+  document.querySelector("#archive-stats-years").replaceChildren(...rows);
+  document.querySelector("#archive-year-stats").hidden = false;
+}
+
+function renderSortedArchive(grid, entries, mode) {
+  const list = document.createElement("div");
+  list.className = entries.length ? "entry-list" : "empty-state";
+  if (entries.length) {
+    entries.sort((a, b) => compareArchiveEntries(a, b, mode));
+    entries.forEach((entry) => list.appendChild(buildEntryCard(entry, true)));
+  } else {
+    list.textContent = t("emptyState");
+  }
+  grid.replaceChildren(list);
+}
+
+function renderShelf(type, gridSelector, contextSelector, sortMode) {
   const grid = document.querySelector(gridSelector);
 
   if (!grid) {
@@ -1235,6 +1369,11 @@ function renderShelf(type, gridSelector, contextSelector) {
     emptyState.className = "empty-state";
     emptyState.textContent = t("emptyState");
     grid.appendChild(emptyState);
+    return;
+  }
+
+  if (sortMode !== "grouped") {
+    renderSortedArchive(grid, visible, sortMode);
     return;
   }
 
@@ -1305,21 +1444,21 @@ function renderJournal() {
   renderScopeCountryHint(countryEntries);
   renderShelfLinks(filmEntries.length, bookEntries.length);
 
-  if (filmSection && bookSection) {
-    if (state.libraryScope === "film") {
-      filmSection.style.display = "block";
-      bookSection.style.display = "none";
-    } else if (state.libraryScope === "book") {
-      filmSection.style.display = "none";
-      bookSection.style.display = "block";
-    } else {
-      filmSection.style.display = "block";
-      bookSection.style.display = "block";
-    }
-  }
+  const scope = state.libraryScope;
+  const sortMode = state.archiveSortByScope[scope];
+  const showCombined = scope === "all" && sortMode !== "grouped";
+  document.querySelector("#archive-sort").value = sortMode;
+  document.querySelector("#combined-shelf").hidden = !showCombined;
+  filmSection.style.display = scope === "book" || showCombined ? "none" : "block";
+  bookSection.style.display = scope === "film" || showCombined ? "none" : "block";
 
-  renderShelf("film", "#film-shelf-grid", "#film-shelf-context");
-  renderShelf("book", "#book-shelf-grid", "#book-shelf-context");
+  renderArchiveYearStats();
+  if (showCombined) {
+    renderSortedArchive(document.querySelector("#combined-shelf-grid"), visibleEntries, sortMode);
+    return;
+  }
+  if (scope !== "book") renderShelf("film", "#film-shelf-grid", "#film-shelf-context", sortMode);
+  if (scope !== "film") renderShelf("book", "#book-shelf-grid", "#book-shelf-context", sortMode);
 }
 
 function renderLatestFilms() {
@@ -1707,6 +1846,11 @@ if (window.location.hash) {
     section.classList.add("is-visible");
   });
 }
+
+document.querySelector("#archive-sort")?.addEventListener("change", (event) => {
+  state.archiveSortByScope[state.libraryScope] = event.target.value;
+  renderJournal();
+});
 
 initializeJournalStateFromQuery();
 applyLanguage();

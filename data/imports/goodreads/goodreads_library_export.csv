@@ -1,4 +1,7 @@
 Book Id,Title,Author,Author l-f,Additional Authors,ISBN,ISBN13,My Rating,Publisher,Binding,Number of Pages,Year Published,Original Publication Year,Date Read,Date Added,Bookshelves,Bookshelves with positions,Exclusive Shelf,My Review,Spoiler,Private Notes,Read Count,Owned Copies
+6952,Like Water for Chocolate,Laura Esquivel,"Esquivel, Laura","Carol Christensen, Thomas  Christensen","=""""","=""""",2.5,Black Swan,Paperback,258,1993,1989,2026/11/01,2026/12/11,,,read,,,,1,0
+4406,East of Eden,John Steinbeck,"Steinbeck, John",,"=""0142000655""","=""9780142000656""",5.0,Penguin Books,Paperback,601,2002,1952,2026/12/11,2026/12/11,,,read,,,,1,0
+8715563,Kolera Günlerinde Aşk,Gabriel García Márquez,"Márquez, Gabriel García",Şadan Karadeniz,"=""9755100229""","=""9789755100227""",3.0,Can Yayınları,Paperback,442,2010,1985,,2026/04/10,,,read,,,,1,0
 210678433,Reservoir Bitches,Dahlia de la Cerda,"Cerda, Dahlia de la","Julia Sanches, Heather Cleary","=""1761385992""","=""9781761385995""",0,Scribe,Kindle Edition,160,2024,2019,,2026/10/17,,,read,,,,1,0
 248296726,Peck & Peck,Bonnie Garmus,"Garmus, Bonnie",,"=""166825106X""","=""9781668251065""",0,Scribner,Hardcover,432,2026,2026,,2026/10/17,to-read,to-read (#10),to-read,,,,0,0
 22822858,A Little Life,Hanya Yanagihara,"Yanagihara, Hanya",,"=""0385539258""","=""9780385539258""",0,Doubleday,Hardcover,736,2015,2015,,2026/10/17,,,read,,,,1,0
@@ -48,7 +51,6 @@ Book Id,Title,Author,Author l-f,Additional Authors,ISBN,ISBN13,My Rating,Publish
 27758443,İnsanlığın Yıldızının Parladığı Anlar - On Dört Tarihsel Minyatür - Mini Kitap,Stefan Zweig,"Zweig, Stefan",Kasım Eğit,"=""975072674X""","=""9789750726743""",4.0,Can Yayınları,Flipback,576,2015,1927,,2026/04/10,,,read,,,,1,0
 41738614,Istanbul Kirmizisi - Mini Kitap,Ferzan Özpetek,"Özpetek, Ferzan",,"=""9750733320""","=""9789750733321""",3.0,Can Yayinlari,Paperback,240,2016,2013,,2026/04/10,,,read,,,,1,0
 20705313,Charlie'nin Çikolata Fabrikası (Charlie Bucket #1),Roald Dahl,"Dahl, Roald",Celâl Üster,"=""9755100989""","=""9789755100982""",4.0,Can Çocuk Yayınları ,Paperback,205,2009,1964,,2026/04/10,,,read,,,,1,0
-8715563,Kolera Günlerinde Aşk,Gabriel García Márquez,"Márquez, Gabriel García",Şadan Karadeniz,"=""9755100229""","=""9789755100227""",3.0,Can Yayınları,Paperback,442,2010,,,2026/04/10,,,read,,,,1,0
 13490314,"Şeker Portakalı (Zeze, #1)",José Mauro de Vasconcelos,"Vasconcelos, José Mauro de",Aydın Emeç,"=""9750719409""","=""9789750719400""",5.0,Can Yayınları,Paperback,184,2000,1968,,2026/04/10,,,read,,,,1,0
 9269274,Yabancı,Albert Camus,"Camus, Albert",Vedat Günyol,"=""9755105867""","=""9789755105864""",5.0,Can Yayınları,Paperback,119,1996,1942,,2026/04/10,,,read,,,,1,0
 22045368,Dava,Franz Kafka,"Kafka, Franz",Ahmet Cemal,"=""""","=""""",5.0,Can Yayınları / Dünya Klasikleri Dizisi,ebook,248,,1925,,2026/04/10,,,read,,,,1,0
@@ -123,7 +125,7 @@ Book Id,Title,Author,Author l-f,Additional Authors,ISBN,ISBN13,My Rating,Publish
 33297733,Amok Koşucusu,Stefan Zweig,"Zweig, Stefan",Nafer Ermiş,"=""""","=""""",3.0,Türkiye İş Bankası Kültür Yayınları,Paperback,64,2016,1922,,2024/10/10,,,read,,,,1,0
 27779272,Muhteşem Gatsby,F. Scott Fitzgerald,"Fitzgerald, F. Scott",Fadime Kâhya,"=""6053325953""","=""9786053325956""",4.0,Türkiye İş Bankası Kültür Yayınları,Paperback,176,2015,1925,,2024/10/10,,,read,,,,1,0
 13580479,Sineklerin Tanrısı,William Golding,"Golding, William",Mîna Urgan,"=""9754582904""","=""9789754582901""",4.0,Türkiye İş Bankası Kültür Yayınları,Paperback,272,2008,1954,,2024/10/10,,,read,,,,1,0
-39712933,Usta ve Margarita,Mikhail Bulgakov,"Bulgakov, Mikhail",Mustafa Kemal Yılmaz,"=""6052954140""","=""9786052954140""",3.0,Türkiye İş Bankası Kültür Yayınları,Paperback,520,2018,1967,,2024/10/10,,,read,,,,1,0
+39712933,Usta ve Margarita,Mikhail Bulgakov,"Bulgakov, Mikhail",Mustafa Kemal Yılmaz,"=""6052954140""","=""9786052954140""",3.0,Türkiye İş Bankası Kültür Yayınları,Paperback,520,2018,1966,,2024/10/10,,,read,,,,1,0
 19458775,Otomatik Portakal,Anthony Burgess,"Burgess, Anthony",Dost Körpe,"=""9944885703""","=""9789944885706""",4.0,Türkiye İş Bankası Kültür Yayınları,Paperback,172,2013,1962,,2024/10/10,,,read,,,,1,0
 25382457,Bir Kadının Yaşamından Yirmi Dört Saat,Stefan Zweig,"Zweig, Stefan",Mahmure Kahraman,"=""6053324221""","=""9786053324225""",3.0,Türkiye İş Bankası Kültür Yayınları,Paperback,80,2015,1925,,2024/10/10,,,read,,,,1,0
 23642646,Kafamda Bir Tuhaflık,Orhan Pamuk,"Pamuk, Orhan",,"=""""","=""""",5.0,Yapı Kredi Yayınları,Paperback,480,2014,2014,,2024/10/10,,,read,,,,1,0

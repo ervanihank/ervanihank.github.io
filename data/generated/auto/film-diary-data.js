@@ -38671,5 +38671,545 @@ const filmDiaryEntries = [
         "2025"
       ]
     }
+  },
+  {
+    "id": "you-can-see-everything-2026",
+    "type": "film",
+    "title": {
+      "en": "You Can See Everything",
+      "tr": "You Can See Everything"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": null,
+    "letterboxdUrl": "https://boxd.it/gTCSSZ",
+    "year": "2026",
+    "watchedDate": "2026-10-21",
+    "note": {
+      "en": "Watched on 2026-10-21. Rated 4/5.",
+      "tr": "2026-10-21 tarihinde izlendi. Puan: 4/5."
+    },
+    "rating": "4/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ]
+    }
+  },
+  {
+    "id": "fatherland-2026",
+    "type": "film",
+    "title": {
+      "en": "Fatherland",
+      "tr": "Fatherland"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": null,
+    "letterboxdUrl": "https://boxd.it/gWnLj1",
+    "year": "2026",
+    "watchedDate": "2026-10-24",
+    "note": {
+      "en": "Watched on 2026-10-24. Rated 3.5/5.",
+      "tr": "2026-10-24 tarihinde izlendi. Puan: 3.5/5."
+    },
+    "rating": "3.5/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ]
+    }
+  },
+  {
+    "id": "queen-at-sea-2026",
+    "type": "film",
+    "title": {
+      "en": "Queen at Sea",
+      "tr": "Queen at Sea"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": null,
+    "letterboxdUrl": "https://boxd.it/h5tEOp",
+    "year": "2026",
+    "watchedDate": "2026-10-31",
+    "note": {
+      "en": "Watched on 2026-10-31. Rated 4/5.",
+      "tr": "2026-10-31 tarihinde izlendi. Puan: 4/5."
+    },
+    "rating": "4/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ]
+    }
+  },
+  {
+    "id": "mouse-2026",
+    "type": "film",
+    "title": {
+      "en": "Mouse",
+      "tr": "Mouse"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": null,
+    "letterboxdUrl": "https://boxd.it/h9pB5J",
+    "year": "2026",
+    "watchedDate": "2026-11-03",
+    "note": {
+      "en": "Watched on 2026-11-03. Rated 3.5/5.",
+      "tr": "2026-11-03 tarihinde izlendi. Puan: 3.5/5."
+    },
+    "rating": "3.5/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ]
+    }
+  },
+  {
+    "id": "everytime-2026",
+    "type": "film",
+    "title": {
+      "en": "Everytime",
+      "tr": "Everytime"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": null,
+    "letterboxdUrl": "https://boxd.it/hcahzr",
+    "year": "2026",
+    "watchedDate": "2026-11-06",
+    "note": {
+      "en": "Watched on 2026-11-06. Rated 3.5/5.",
+      "tr": "2026-11-06 tarihinde izlendi. Puan: 3.5/5."
+    },
+    "rating": "3.5/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ]
+    }
+  },
+  {
+    "id": "the-remains-of-the-day-1993",
+    "type": "film",
+    "title": {
+      "en": "The Remains of the Day",
+      "tr": "The Remains of the Day"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": null,
+    "letterboxdUrl": "https://boxd.it/hcyCwL",
+    "year": "1993",
+    "watchedDate": "2026-11-07",
+    "note": {
+      "en": "Watched on 2026-11-07. Rated 3/5.",
+      "tr": "2026-11-07 tarihinde izlendi. Puan: 3/5."
+    },
+    "rating": "3/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "1993"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "1993"
+      ]
+    }
+  },
+  {
+    "id": "last-meal-2026",
+    "type": "film",
+    "title": {
+      "en": "Last Meal",
+      "tr": "Last Meal"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": null,
+    "letterboxdUrl": "https://boxd.it/hqXtq1",
+    "year": "2026",
+    "watchedDate": "2026-11-21",
+    "note": {
+      "en": "Watched on 2026-11-21. Rated 0.5/5.",
+      "tr": "2026-11-21 tarihinde izlendi. Puan: 0.5/5."
+    },
+    "rating": "0.5/5",
+    "essay": {
+      "en": "<h3>Diary Review</h3><p>Yaaaa sabir!</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu film icin notlarimi sadece Ingilizce yazdim ve zoraki bir Turkce ceviri yapmak istemedim. Lutfen Ingilizce versiyona bakiniz.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ]
+    }
+  },
+  {
+    "id": "minotaur-2026",
+    "type": "film",
+    "title": {
+      "en": "Minotaur",
+      "tr": "Minotaur"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": null,
+    "letterboxdUrl": "https://boxd.it/hqoFqR",
+    "year": "2026",
+    "watchedDate": "2026-11-21",
+    "note": {
+      "en": "Watched on 2026-11-21. Rated 4/5.",
+      "tr": "2026-11-21 tarihinde izlendi. Puan: 4/5."
+    },
+    "rating": "4/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ]
+    }
+  },
+  {
+    "id": "josephine-2026",
+    "type": "film",
+    "title": {
+      "en": "Josephine",
+      "tr": "Josephine"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": null,
+    "letterboxdUrl": "https://boxd.it/hxLR7h",
+    "year": "2026",
+    "watchedDate": "2026-11-28",
+    "note": {
+      "en": "Watched on 2026-11-28. Rated 4/5.",
+      "tr": "2026-11-28 tarihinde izlendi. Puan: 4/5."
+    },
+    "rating": "4/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ]
+    }
+  },
+  {
+    "id": "nuisance-bear-2026",
+    "type": "film",
+    "title": {
+      "en": "Nuisance Bear",
+      "tr": "Nuisance Bear"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": null,
+    "letterboxdUrl": "https://boxd.it/hDUcDj",
+    "year": "2026",
+    "watchedDate": "2026-12-05",
+    "note": {
+      "en": "Watched on 2026-12-05. Rated 4/5.",
+      "tr": "2026-12-05 tarihinde izlendi. Puan: 4/5."
+    },
+    "rating": "4/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2026"
+      ]
+    }
+  },
+  {
+    "id": "like-water-for-chocolate-1991",
+    "type": "film",
+    "title": {
+      "en": "Like Water for Chocolate",
+      "tr": "Like Water for Chocolate"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": null,
+    "letterboxdUrl": "https://boxd.it/hIlVLd",
+    "year": "1991",
+    "watchedDate": "2026-12-09",
+    "note": {
+      "en": "Watched on 2026-12-09. Rated 3/5.",
+      "tr": "2026-12-09 tarihinde izlendi. Puan: 3/5."
+    },
+    "rating": "3/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "1991"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "1991"
+      ]
+    }
+  },
+  {
+    "id": "destiny-2006",
+    "type": "film",
+    "title": {
+      "en": "Destiny",
+      "tr": "Destiny"
+    },
+    "creator": "Unknown",
+    "country": "unknown",
+    "countryLabel": {
+      "en": "Unknown",
+      "tr": "Unknown"
+    },
+    "coverUrl": null,
+    "letterboxdUrl": "https://boxd.it/hJKhWJ",
+    "year": "2006",
+    "watchedDate": "2026-12-10",
+    "note": {
+      "en": "Watched on 2026-12-10. Rated 2/5.",
+      "tr": "2026-12-10 tarihinde izlendi. Puan: 2/5."
+    },
+    "rating": "2/5",
+    "essay": {
+      "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+      "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+    },
+    "quotes": {
+      "en": [],
+      "tr": []
+    },
+    "tags": {
+      "en": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2006"
+      ],
+      "tr": [
+        "letterboxd",
+        "diary",
+        "unknown",
+        "2006"
+      ]
+    }
   }
 ];

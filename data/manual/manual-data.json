@@ -108,8 +108,165 @@
     "bookClub": []
   },
   "overrides": {
-    "booksById": {},
+    "booksById": {
+      "east-of-eden-steinbeck": {
+        "title": {
+          "tr": "Cennetin Doğusu"
+        },
+        "year": "1952"
+      },
+      "like-water-for-chocolate-esquivel": {
+        "title": {
+          "tr": "Acı Çikolata"
+        },
+        "year": "1989",
+        "country": "mexico",
+        "countryLabel": {
+          "en": "Mexico",
+          "tr": "Meksika"
+        },
+        "bookClubUrl": "bookclub-notes.html?entry=aci-cikolata"
+      },
+      "mulksuzler-guin": {
+        "bookClubUrl": "bookclub-notes.html?entry=mulksuzler"
+      }
+    },
     "filmsById": {
+      "you-can-see-everything-2026": {
+        "coverUrl": "https://static.boxofficeturkiye.com/movie/poster/300x429/27/2018627-82006574.jpg",
+        "creator": "Nathan Fielder, Lance Oppenheim",
+        "country": "unitedStates",
+        "countryLabel": {
+          "en": "United States",
+          "tr": "Amerika Birleşik Devletleri"
+        },
+        "title": {
+          "tr": "Her Şey Ortada"
+        }
+      },
+      "fatherland-2026": {
+        "coverUrl": "https://www.impawards.com/intl/poland/2026/posters/fatherland_xxlg.jpg",
+        "creator": "Paweł Pawlikowski",
+        "country": "poland",
+        "countryLabel": {
+          "en": "Poland",
+          "tr": "Polonya"
+        },
+        "title": {
+          "tr": "Ata Yurdu"
+        }
+      },
+      "queen-at-sea-2026": {
+        "coverUrl": "https://m.media-amazon.com/images/M/MV5BNjg2Yzg1OTUtYTE4Ni00NGEyLWEwMzUtNDBmM2Q0ZTY4NWEwXkEyXkFqcGc%40._V1_.jpg",
+        "creator": "Lance Hammer",
+        "country": "unitedKingdom",
+        "countryLabel": {
+          "en": "United Kingdom",
+          "tr": "Birleşik Krallık"
+        },
+        "title": {
+          "tr": "Kraliçe Zor Durumda"
+        }
+      },
+      "mouse-2026": {
+        "coverUrl": "https://images.squarespace-cdn.com/content/v1/67798fc2c74211574c2bfb4b/ff8454b7-6bd0-4e22-9e41-51d8498ed551/MV5BMDc2YmUxNDYtNDFjMS00NWMwLWJmZGEtNTdjMTkyMTNmMTU5XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg?format=500w",
+        "creator": "Kelly O’Sullivan, Alex Thompson",
+        "country": "unitedStates",
+        "countryLabel": {
+          "en": "United States",
+          "tr": "Amerika Birleşik Devletleri"
+        }
+      },
+      "everytime-2026": {
+        "coverUrl": "https://www.eksystent.com/uploads/4/7/8/0/47800305/everytime_plakat_rgb_150mm.jpg",
+        "creator": "Sandra Wollner",
+        "country": "austria",
+        "countryLabel": {
+          "en": "Austria",
+          "tr": "Avusturya"
+        },
+        "title": {
+          "tr": "Her Defa"
+        }
+      },
+      "the-remains-of-the-day-1993": {
+        "coverUrl": "https://filmartgallery.com/cdn/shop/products/Remains-of-the-Day-Vintage-Movie-Poster-Original.jpg?v=1738909992&width=500",
+        "creator": "James Ivory",
+        "country": "unitedKingdom",
+        "countryLabel": {
+          "en": "United Kingdom",
+          "tr": "Birleşik Krallık"
+        },
+        "title": {
+          "tr": "Günden Kalanlar"
+        }
+      },
+      "minotaur-2026": {
+        "coverUrl": "https://tr.web.img4.acsta.net/img/16/78/1678298fec0da1238c8d2ac5cc59af1f.jpg",
+        "creator": "Andrey Zvyagintsev",
+        "country": "france",
+        "countryLabel": {
+          "en": "France",
+          "tr": "Fransa"
+        },
+        "title": {
+          "tr": "Minotor"
+        }
+      },
+      "last-meal-2026": {
+        "coverUrl": "https://static.boxofficeturkiye.com/movie/poster/300x429/32/2018632-82084368.jpg",
+        "creator": "Özcan Deniz",
+        "country": "turkey",
+        "countryLabel": {
+          "en": "Turkey",
+          "tr": "Türkiye"
+        },
+        "title": {
+          "tr": "Son Yemek"
+        }
+      },
+      "josephine-2026": {
+        "coverUrl": "https://multiplex.ua/images/62/3f/623f9afb508133e686c04ec884321ffd.jpeg",
+        "creator": "Beth de Araújo",
+        "country": "unitedStates",
+        "countryLabel": {
+          "en": "United States",
+          "tr": "Amerika Birleşik Devletleri"
+        }
+      },
+      "nuisance-bear-2026": {
+        "coverUrl": "https://m.media-amazon.com/images/M/MV5BOTQ3MDEwOWItOTgwMS00MDIxLWFhZWItYThhOGJkNGMzNGQ5XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+        "creator": "Gabriela Osio Vanden, Jack Weisman",
+        "country": "canada",
+        "countryLabel": {
+          "en": "Canada",
+          "tr": "Kanada"
+        }
+      },
+      "like-water-for-chocolate-1991": {
+        "coverUrl": "https://cameralabs.org/aeonmedia/zenfoto/12105/88640/kak-voda-dlya-shokolada-like-water-for-chocolate-1992-rezhissjor-alfonso_large.jpg",
+        "creator": "Alfonso Arau",
+        "country": "mexico",
+        "countryLabel": {
+          "en": "Mexico",
+          "tr": "Meksika"
+        },
+        "title": {
+          "tr": "Acı Çikolata"
+        }
+      },
+      "destiny-2006": {
+        "coverUrl": "https://images.justwatch.com/poster/258064922/s718/Kader.jpg",
+        "creator": "Zeki Demirkubuz",
+        "country": "turkey",
+        "countryLabel": {
+          "en": "Turkey",
+          "tr": "Türkiye"
+        },
+        "title": {
+          "tr": "Kader"
+        }
+      },
       "little-miss-sunshine-2006": {
         "creator": "Jonathan Dayton, Valerie Faris",
         "country": "unitedStates",

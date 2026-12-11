@@ -2,8 +2,8 @@
 // Use tools/update_site_data.py or ./update_site_data.sh
 
 const siteData = {
-  "lastUpdated": "2026-10-20",
-  "generatedAt": "2026-10-20T15:47:08.493073+00:00",
+  "lastUpdated": "2026-12-11",
+  "generatedAt": "2026-12-11T23:22:16.434739+00:00",
   "sources": {
     "auto": {
       "books": "data/generated/auto/book-data.js",
@@ -102,6 +102,102 @@ const siteData = {
           "library",
           "feride-cicekoglu",
           "turkey"
+        ]
+      }
+    },
+    {
+      "id": "east-of-eden-steinbeck",
+      "type": "book",
+      "title": {
+        "en": "East of Eden",
+        "tr": "Cennetin Doğusu"
+      },
+      "creator": "John Steinbeck",
+      "country": "unitedStates",
+      "countryLabel": {
+        "en": "United States",
+        "tr": "United States"
+      },
+      "year": "1952",
+      "readDate": "2026/12/11",
+      "coverUrl": "assets/images/covers/books/East of Eden.jpg",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/4406",
+      "bookClubUrl": null,
+      "rating": "5/5",
+      "note": {
+        "en": "I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.",
+        "tr": "Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum."
+      },
+      "essay": {
+        "en": "<h3>Reading Note</h3><p>I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.</p>",
+        "tr": "<h3>Okuma Notu</h3><p>Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "goodreads",
+          "library",
+          "john-steinbeck",
+          "united-states",
+          "2002"
+        ],
+        "tr": [
+          "goodreads",
+          "library",
+          "john-steinbeck",
+          "united-states",
+          "2002"
+        ]
+      }
+    },
+    {
+      "id": "like-water-for-chocolate-esquivel",
+      "type": "book",
+      "title": {
+        "en": "Like Water for Chocolate",
+        "tr": "Acı Çikolata"
+      },
+      "creator": "Laura Esquivel",
+      "country": "mexico",
+      "countryLabel": {
+        "en": "Mexico",
+        "tr": "Meksika"
+      },
+      "year": "1989",
+      "readDate": "2026/11/01",
+      "coverUrl": "assets/images/covers/books/like-water-for-chocolate.jpg",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/6952",
+      "bookClubUrl": "bookclub-notes.html?entry=aci-cikolata",
+      "rating": "2.5/5",
+      "note": {
+        "en": "I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.",
+        "tr": "Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum."
+      },
+      "essay": {
+        "en": "<h3>Reading Note</h3><p>I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.</p>",
+        "tr": "<h3>Okuma Notu</h3><p>Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "goodreads",
+          "library",
+          "laura-esquivel",
+          "unknown",
+          "1993"
+        ],
+        "tr": [
+          "goodreads",
+          "library",
+          "laura-esquivel",
+          "unknown",
+          "1993"
         ]
       }
     },
@@ -218,7 +314,7 @@ const siteData = {
       "readDate": "2026/06/01",
       "coverUrl": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1456432634i/9269408.jpg",
       "goodreadsUrl": "https://www.goodreads.com/book/show/9269408",
-      "bookClubUrl": null,
+      "bookClubUrl": "bookclub-notes.html?entry=mulksuzler",
       "rating": "4/5",
       "note": {
         "en": "I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.",
@@ -10838,6 +10934,546 @@ const siteData = {
     }
   ],
   "films": [
+    {
+      "id": "destiny-2006",
+      "type": "film",
+      "title": {
+        "en": "Destiny",
+        "tr": "Kader"
+      },
+      "creator": "Zeki Demirkubuz",
+      "country": "turkey",
+      "countryLabel": {
+        "en": "Turkey",
+        "tr": "Türkiye"
+      },
+      "coverUrl": "https://images.justwatch.com/poster/258064922/s718/Kader.jpg",
+      "letterboxdUrl": "https://boxd.it/hJKhWJ",
+      "year": "2006",
+      "watchedDate": "2026-12-10",
+      "note": {
+        "en": "Watched on 2026-12-10. Rated 2/5.",
+        "tr": "2026-12-10 tarihinde izlendi. Puan: 2/5."
+      },
+      "rating": "2/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2006"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2006"
+        ]
+      }
+    },
+    {
+      "id": "like-water-for-chocolate-1991",
+      "type": "film",
+      "title": {
+        "en": "Like Water for Chocolate",
+        "tr": "Acı Çikolata"
+      },
+      "creator": "Alfonso Arau",
+      "country": "mexico",
+      "countryLabel": {
+        "en": "Mexico",
+        "tr": "Meksika"
+      },
+      "coverUrl": "https://cameralabs.org/aeonmedia/zenfoto/12105/88640/kak-voda-dlya-shokolada-like-water-for-chocolate-1992-rezhissjor-alfonso_large.jpg",
+      "letterboxdUrl": "https://boxd.it/hIlVLd",
+      "year": "1991",
+      "watchedDate": "2026-12-09",
+      "note": {
+        "en": "Watched on 2026-12-09. Rated 3/5.",
+        "tr": "2026-12-09 tarihinde izlendi. Puan: 3/5."
+      },
+      "rating": "3/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "1991"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "1991"
+        ]
+      }
+    },
+    {
+      "id": "nuisance-bear-2026",
+      "type": "film",
+      "title": {
+        "en": "Nuisance Bear",
+        "tr": "Nuisance Bear"
+      },
+      "creator": "Gabriela Osio Vanden, Jack Weisman",
+      "country": "canada",
+      "countryLabel": {
+        "en": "Canada",
+        "tr": "Kanada"
+      },
+      "coverUrl": "https://m.media-amazon.com/images/M/MV5BOTQ3MDEwOWItOTgwMS00MDIxLWFhZWItYThhOGJkNGMzNGQ5XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "letterboxdUrl": "https://boxd.it/hDUcDj",
+      "year": "2026",
+      "watchedDate": "2026-12-05",
+      "note": {
+        "en": "Watched on 2026-12-05. Rated 4/5.",
+        "tr": "2026-12-05 tarihinde izlendi. Puan: 4/5."
+      },
+      "rating": "4/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "josephine-2026",
+      "type": "film",
+      "title": {
+        "en": "Josephine",
+        "tr": "Josephine"
+      },
+      "creator": "Beth de Araújo",
+      "country": "unitedStates",
+      "countryLabel": {
+        "en": "United States",
+        "tr": "Amerika Birleşik Devletleri"
+      },
+      "coverUrl": "https://multiplex.ua/images/62/3f/623f9afb508133e686c04ec884321ffd.jpeg",
+      "letterboxdUrl": "https://boxd.it/hxLR7h",
+      "year": "2026",
+      "watchedDate": "2026-11-28",
+      "note": {
+        "en": "Watched on 2026-11-28. Rated 4/5.",
+        "tr": "2026-11-28 tarihinde izlendi. Puan: 4/5."
+      },
+      "rating": "4/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "last-meal-2026",
+      "type": "film",
+      "title": {
+        "en": "Last Meal",
+        "tr": "Son Yemek"
+      },
+      "creator": "Özcan Deniz",
+      "country": "turkey",
+      "countryLabel": {
+        "en": "Turkey",
+        "tr": "Türkiye"
+      },
+      "coverUrl": "https://static.boxofficeturkiye.com/movie/poster/300x429/32/2018632-82084368.jpg",
+      "letterboxdUrl": "https://boxd.it/hqXtq1",
+      "year": "2026",
+      "watchedDate": "2026-11-21",
+      "note": {
+        "en": "Watched on 2026-11-21. Rated 0.5/5.",
+        "tr": "2026-11-21 tarihinde izlendi. Puan: 0.5/5."
+      },
+      "rating": "0.5/5",
+      "essay": {
+        "en": "<h3>Diary Review</h3><p>Yaaaa sabir!</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu film icin notlarimi sadece Ingilizce yazdim ve zoraki bir Turkce ceviri yapmak istemedim. Lutfen Ingilizce versiyona bakiniz.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "minotaur-2026",
+      "type": "film",
+      "title": {
+        "en": "Minotaur",
+        "tr": "Minotor"
+      },
+      "creator": "Andrey Zvyagintsev",
+      "country": "france",
+      "countryLabel": {
+        "en": "France",
+        "tr": "Fransa"
+      },
+      "coverUrl": "https://tr.web.img4.acsta.net/img/16/78/1678298fec0da1238c8d2ac5cc59af1f.jpg",
+      "letterboxdUrl": "https://boxd.it/hqoFqR",
+      "year": "2026",
+      "watchedDate": "2026-11-21",
+      "note": {
+        "en": "Watched on 2026-11-21. Rated 4/5.",
+        "tr": "2026-11-21 tarihinde izlendi. Puan: 4/5."
+      },
+      "rating": "4/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "the-remains-of-the-day-1993",
+      "type": "film",
+      "title": {
+        "en": "The Remains of the Day",
+        "tr": "Günden Kalanlar"
+      },
+      "creator": "James Ivory",
+      "country": "unitedKingdom",
+      "countryLabel": {
+        "en": "United Kingdom",
+        "tr": "Birleşik Krallık"
+      },
+      "coverUrl": "https://filmartgallery.com/cdn/shop/products/Remains-of-the-Day-Vintage-Movie-Poster-Original.jpg?v=1738909992&width=500",
+      "letterboxdUrl": "https://boxd.it/hcyCwL",
+      "year": "1993",
+      "watchedDate": "2026-11-07",
+      "note": {
+        "en": "Watched on 2026-11-07. Rated 3/5.",
+        "tr": "2026-11-07 tarihinde izlendi. Puan: 3/5."
+      },
+      "rating": "3/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "1993"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "1993"
+        ]
+      }
+    },
+    {
+      "id": "everytime-2026",
+      "type": "film",
+      "title": {
+        "en": "Everytime",
+        "tr": "Her Defa"
+      },
+      "creator": "Sandra Wollner",
+      "country": "austria",
+      "countryLabel": {
+        "en": "Austria",
+        "tr": "Avusturya"
+      },
+      "coverUrl": "https://www.eksystent.com/uploads/4/7/8/0/47800305/everytime_plakat_rgb_150mm.jpg",
+      "letterboxdUrl": "https://boxd.it/hcahzr",
+      "year": "2026",
+      "watchedDate": "2026-11-06",
+      "note": {
+        "en": "Watched on 2026-11-06. Rated 3.5/5.",
+        "tr": "2026-11-06 tarihinde izlendi. Puan: 3.5/5."
+      },
+      "rating": "3.5/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "mouse-2026",
+      "type": "film",
+      "title": {
+        "en": "Mouse",
+        "tr": "Mouse"
+      },
+      "creator": "Kelly O’Sullivan, Alex Thompson",
+      "country": "unitedStates",
+      "countryLabel": {
+        "en": "United States",
+        "tr": "Amerika Birleşik Devletleri"
+      },
+      "coverUrl": "https://images.squarespace-cdn.com/content/v1/67798fc2c74211574c2bfb4b/ff8454b7-6bd0-4e22-9e41-51d8498ed551/MV5BMDc2YmUxNDYtNDFjMS00NWMwLWJmZGEtNTdjMTkyMTNmMTU5XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg?format=500w",
+      "letterboxdUrl": "https://boxd.it/h9pB5J",
+      "year": "2026",
+      "watchedDate": "2026-11-03",
+      "note": {
+        "en": "Watched on 2026-11-03. Rated 3.5/5.",
+        "tr": "2026-11-03 tarihinde izlendi. Puan: 3.5/5."
+      },
+      "rating": "3.5/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "queen-at-sea-2026",
+      "type": "film",
+      "title": {
+        "en": "Queen at Sea",
+        "tr": "Kraliçe Zor Durumda"
+      },
+      "creator": "Lance Hammer",
+      "country": "unitedKingdom",
+      "countryLabel": {
+        "en": "United Kingdom",
+        "tr": "Birleşik Krallık"
+      },
+      "coverUrl": "https://m.media-amazon.com/images/M/MV5BNjg2Yzg1OTUtYTE4Ni00NGEyLWEwMzUtNDBmM2Q0ZTY4NWEwXkEyXkFqcGc%40._V1_.jpg",
+      "letterboxdUrl": "https://boxd.it/h5tEOp",
+      "year": "2026",
+      "watchedDate": "2026-10-31",
+      "note": {
+        "en": "Watched on 2026-10-31. Rated 4/5.",
+        "tr": "2026-10-31 tarihinde izlendi. Puan: 4/5."
+      },
+      "rating": "4/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "fatherland-2026",
+      "type": "film",
+      "title": {
+        "en": "Fatherland",
+        "tr": "Ata Yurdu"
+      },
+      "creator": "Paweł Pawlikowski",
+      "country": "poland",
+      "countryLabel": {
+        "en": "Poland",
+        "tr": "Polonya"
+      },
+      "coverUrl": "https://www.impawards.com/intl/poland/2026/posters/fatherland_xxlg.jpg",
+      "letterboxdUrl": "https://boxd.it/gWnLj1",
+      "year": "2026",
+      "watchedDate": "2026-10-24",
+      "note": {
+        "en": "Watched on 2026-10-24. Rated 3.5/5.",
+        "tr": "2026-10-24 tarihinde izlendi. Puan: 3.5/5."
+      },
+      "rating": "3.5/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "you-can-see-everything-2026",
+      "type": "film",
+      "title": {
+        "en": "You Can See Everything",
+        "tr": "Her Şey Ortada"
+      },
+      "creator": "Nathan Fielder, Lance Oppenheim",
+      "country": "unitedStates",
+      "countryLabel": {
+        "en": "United States",
+        "tr": "Amerika Birleşik Devletleri"
+      },
+      "coverUrl": "https://static.boxofficeturkiye.com/movie/poster/300x429/27/2018627-82006574.jpg",
+      "letterboxdUrl": "https://boxd.it/gTCSSZ",
+      "year": "2026",
+      "watchedDate": "2026-10-21",
+      "note": {
+        "en": "Watched on 2026-10-21. Rated 4/5.",
+        "tr": "2026-10-21 tarihinde izlendi. Puan: 4/5."
+      },
+      "rating": "4/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
     {
       "id": "gazelle-2025",
       "type": "film",
@@ -49512,6 +50148,51 @@ const siteData = {
   ],
   "bookClub": [
     {
+      "book": "Acı Çikolata",
+      "englishTitle": "Like Water for Chocolate",
+      "authors": [
+        "Laura Esquivel"
+      ],
+      "date": "2026-12-05",
+      "sortKey": "2026-12-05",
+      "moderator": "Zeynep",
+      "nobel": "",
+      "rating": "",
+      "participants": "",
+      "photoUrl": "assets/images/bookclub/aci_cikolata.jpeg",
+      "slug": "aci-cikolata"
+    },
+    {
+      "book": "Günden Kalanlar",
+      "englishTitle": "The Remains of the Day",
+      "authors": [
+        "Kazuo Ishiguro"
+      ],
+      "date": "2026-11-07",
+      "sortKey": "2026-11-07",
+      "moderator": "Berfin",
+      "nobel": "",
+      "rating": "",
+      "participants": "",
+      "photoUrl": "assets/images/bookclub/gunden_kalanlar.jpeg",
+      "slug": "gunden-kalanlar"
+    },
+    {
+      "book": "Mülksüzler",
+      "englishTitle": "The Dispossessed",
+      "authors": [
+        "Ursula K. Le Guin"
+      ],
+      "date": "2026-09-27",
+      "sortKey": "2026-09-27",
+      "moderator": "Seda",
+      "nobel": "",
+      "rating": "",
+      "participants": "",
+      "photoUrl": null,
+      "slug": "mulksuzler"
+    },
+    {
       "book": "Görme Biçimleri",
       "englishTitle": "Ways of Seeing",
       "authors": [
@@ -49947,6 +50628,102 @@ const siteData = {
       }
     },
     {
+      "id": "east-of-eden-steinbeck",
+      "type": "book",
+      "title": {
+        "en": "East of Eden",
+        "tr": "Cennetin Doğusu"
+      },
+      "creator": "John Steinbeck",
+      "country": "unitedStates",
+      "countryLabel": {
+        "en": "United States",
+        "tr": "United States"
+      },
+      "year": "1952",
+      "readDate": "2026/12/11",
+      "coverUrl": "assets/images/covers/books/East of Eden.jpg",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/4406",
+      "bookClubUrl": null,
+      "rating": "5/5",
+      "note": {
+        "en": "I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.",
+        "tr": "Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum."
+      },
+      "essay": {
+        "en": "<h3>Reading Note</h3><p>I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.</p>",
+        "tr": "<h3>Okuma Notu</h3><p>Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "goodreads",
+          "library",
+          "john-steinbeck",
+          "united-states",
+          "2002"
+        ],
+        "tr": [
+          "goodreads",
+          "library",
+          "john-steinbeck",
+          "united-states",
+          "2002"
+        ]
+      }
+    },
+    {
+      "id": "like-water-for-chocolate-esquivel",
+      "type": "book",
+      "title": {
+        "en": "Like Water for Chocolate",
+        "tr": "Acı Çikolata"
+      },
+      "creator": "Laura Esquivel",
+      "country": "mexico",
+      "countryLabel": {
+        "en": "Mexico",
+        "tr": "Meksika"
+      },
+      "year": "1989",
+      "readDate": "2026/11/01",
+      "coverUrl": "assets/images/covers/books/like-water-for-chocolate.jpg",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/6952",
+      "bookClubUrl": "bookclub-notes.html?entry=aci-cikolata",
+      "rating": "2.5/5",
+      "note": {
+        "en": "I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.",
+        "tr": "Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum."
+      },
+      "essay": {
+        "en": "<h3>Reading Note</h3><p>I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.</p>",
+        "tr": "<h3>Okuma Notu</h3><p>Bu kitabi kitaplar uzerine duzenli notlar tutmaya baslamadan once okumustum. Bu kaydi okuma yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "goodreads",
+          "library",
+          "laura-esquivel",
+          "unknown",
+          "1993"
+        ],
+        "tr": [
+          "goodreads",
+          "library",
+          "laura-esquivel",
+          "unknown",
+          "1993"
+        ]
+      }
+    },
+    {
       "id": "bahcivan-ve-olum-gospodinov",
       "type": "book",
       "title": {
@@ -50059,7 +50836,7 @@ const siteData = {
       "readDate": "2026/06/01",
       "coverUrl": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1456432634i/9269408.jpg",
       "goodreadsUrl": "https://www.goodreads.com/book/show/9269408",
-      "bookClubUrl": null,
+      "bookClubUrl": "bookclub-notes.html?entry=mulksuzler",
       "rating": "4/5",
       "note": {
         "en": "I read this book before I started writing regular notes on books. I am keeping this entry as a memory marker in my reading journey.",
@@ -60674,6 +61451,546 @@ const siteData = {
           "peyami-safa",
           "turkey",
           "1968"
+        ]
+      }
+    },
+    {
+      "id": "destiny-2006",
+      "type": "film",
+      "title": {
+        "en": "Destiny",
+        "tr": "Kader"
+      },
+      "creator": "Zeki Demirkubuz",
+      "country": "turkey",
+      "countryLabel": {
+        "en": "Turkey",
+        "tr": "Türkiye"
+      },
+      "coverUrl": "https://images.justwatch.com/poster/258064922/s718/Kader.jpg",
+      "letterboxdUrl": "https://boxd.it/hJKhWJ",
+      "year": "2006",
+      "watchedDate": "2026-12-10",
+      "note": {
+        "en": "Watched on 2026-12-10. Rated 2/5.",
+        "tr": "2026-12-10 tarihinde izlendi. Puan: 2/5."
+      },
+      "rating": "2/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2006"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2006"
+        ]
+      }
+    },
+    {
+      "id": "like-water-for-chocolate-1991",
+      "type": "film",
+      "title": {
+        "en": "Like Water for Chocolate",
+        "tr": "Acı Çikolata"
+      },
+      "creator": "Alfonso Arau",
+      "country": "mexico",
+      "countryLabel": {
+        "en": "Mexico",
+        "tr": "Meksika"
+      },
+      "coverUrl": "https://cameralabs.org/aeonmedia/zenfoto/12105/88640/kak-voda-dlya-shokolada-like-water-for-chocolate-1992-rezhissjor-alfonso_large.jpg",
+      "letterboxdUrl": "https://boxd.it/hIlVLd",
+      "year": "1991",
+      "watchedDate": "2026-12-09",
+      "note": {
+        "en": "Watched on 2026-12-09. Rated 3/5.",
+        "tr": "2026-12-09 tarihinde izlendi. Puan: 3/5."
+      },
+      "rating": "3/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "1991"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "1991"
+        ]
+      }
+    },
+    {
+      "id": "nuisance-bear-2026",
+      "type": "film",
+      "title": {
+        "en": "Nuisance Bear",
+        "tr": "Nuisance Bear"
+      },
+      "creator": "Gabriela Osio Vanden, Jack Weisman",
+      "country": "canada",
+      "countryLabel": {
+        "en": "Canada",
+        "tr": "Kanada"
+      },
+      "coverUrl": "https://m.media-amazon.com/images/M/MV5BOTQ3MDEwOWItOTgwMS00MDIxLWFhZWItYThhOGJkNGMzNGQ5XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "letterboxdUrl": "https://boxd.it/hDUcDj",
+      "year": "2026",
+      "watchedDate": "2026-12-05",
+      "note": {
+        "en": "Watched on 2026-12-05. Rated 4/5.",
+        "tr": "2026-12-05 tarihinde izlendi. Puan: 4/5."
+      },
+      "rating": "4/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "josephine-2026",
+      "type": "film",
+      "title": {
+        "en": "Josephine",
+        "tr": "Josephine"
+      },
+      "creator": "Beth de Araújo",
+      "country": "unitedStates",
+      "countryLabel": {
+        "en": "United States",
+        "tr": "Amerika Birleşik Devletleri"
+      },
+      "coverUrl": "https://multiplex.ua/images/62/3f/623f9afb508133e686c04ec884321ffd.jpeg",
+      "letterboxdUrl": "https://boxd.it/hxLR7h",
+      "year": "2026",
+      "watchedDate": "2026-11-28",
+      "note": {
+        "en": "Watched on 2026-11-28. Rated 4/5.",
+        "tr": "2026-11-28 tarihinde izlendi. Puan: 4/5."
+      },
+      "rating": "4/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "last-meal-2026",
+      "type": "film",
+      "title": {
+        "en": "Last Meal",
+        "tr": "Son Yemek"
+      },
+      "creator": "Özcan Deniz",
+      "country": "turkey",
+      "countryLabel": {
+        "en": "Turkey",
+        "tr": "Türkiye"
+      },
+      "coverUrl": "https://static.boxofficeturkiye.com/movie/poster/300x429/32/2018632-82084368.jpg",
+      "letterboxdUrl": "https://boxd.it/hqXtq1",
+      "year": "2026",
+      "watchedDate": "2026-11-21",
+      "note": {
+        "en": "Watched on 2026-11-21. Rated 0.5/5.",
+        "tr": "2026-11-21 tarihinde izlendi. Puan: 0.5/5."
+      },
+      "rating": "0.5/5",
+      "essay": {
+        "en": "<h3>Diary Review</h3><p>Yaaaa sabir!</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu film icin notlarimi sadece Ingilizce yazdim ve zoraki bir Turkce ceviri yapmak istemedim. Lutfen Ingilizce versiyona bakiniz.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "minotaur-2026",
+      "type": "film",
+      "title": {
+        "en": "Minotaur",
+        "tr": "Minotor"
+      },
+      "creator": "Andrey Zvyagintsev",
+      "country": "france",
+      "countryLabel": {
+        "en": "France",
+        "tr": "Fransa"
+      },
+      "coverUrl": "https://tr.web.img4.acsta.net/img/16/78/1678298fec0da1238c8d2ac5cc59af1f.jpg",
+      "letterboxdUrl": "https://boxd.it/hqoFqR",
+      "year": "2026",
+      "watchedDate": "2026-11-21",
+      "note": {
+        "en": "Watched on 2026-11-21. Rated 4/5.",
+        "tr": "2026-11-21 tarihinde izlendi. Puan: 4/5."
+      },
+      "rating": "4/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "the-remains-of-the-day-1993",
+      "type": "film",
+      "title": {
+        "en": "The Remains of the Day",
+        "tr": "Günden Kalanlar"
+      },
+      "creator": "James Ivory",
+      "country": "unitedKingdom",
+      "countryLabel": {
+        "en": "United Kingdom",
+        "tr": "Birleşik Krallık"
+      },
+      "coverUrl": "https://filmartgallery.com/cdn/shop/products/Remains-of-the-Day-Vintage-Movie-Poster-Original.jpg?v=1738909992&width=500",
+      "letterboxdUrl": "https://boxd.it/hcyCwL",
+      "year": "1993",
+      "watchedDate": "2026-11-07",
+      "note": {
+        "en": "Watched on 2026-11-07. Rated 3/5.",
+        "tr": "2026-11-07 tarihinde izlendi. Puan: 3/5."
+      },
+      "rating": "3/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "1993"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "1993"
+        ]
+      }
+    },
+    {
+      "id": "everytime-2026",
+      "type": "film",
+      "title": {
+        "en": "Everytime",
+        "tr": "Her Defa"
+      },
+      "creator": "Sandra Wollner",
+      "country": "austria",
+      "countryLabel": {
+        "en": "Austria",
+        "tr": "Avusturya"
+      },
+      "coverUrl": "https://www.eksystent.com/uploads/4/7/8/0/47800305/everytime_plakat_rgb_150mm.jpg",
+      "letterboxdUrl": "https://boxd.it/hcahzr",
+      "year": "2026",
+      "watchedDate": "2026-11-06",
+      "note": {
+        "en": "Watched on 2026-11-06. Rated 3.5/5.",
+        "tr": "2026-11-06 tarihinde izlendi. Puan: 3.5/5."
+      },
+      "rating": "3.5/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "mouse-2026",
+      "type": "film",
+      "title": {
+        "en": "Mouse",
+        "tr": "Mouse"
+      },
+      "creator": "Kelly O’Sullivan, Alex Thompson",
+      "country": "unitedStates",
+      "countryLabel": {
+        "en": "United States",
+        "tr": "Amerika Birleşik Devletleri"
+      },
+      "coverUrl": "https://images.squarespace-cdn.com/content/v1/67798fc2c74211574c2bfb4b/ff8454b7-6bd0-4e22-9e41-51d8498ed551/MV5BMDc2YmUxNDYtNDFjMS00NWMwLWJmZGEtNTdjMTkyMTNmMTU5XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg?format=500w",
+      "letterboxdUrl": "https://boxd.it/h9pB5J",
+      "year": "2026",
+      "watchedDate": "2026-11-03",
+      "note": {
+        "en": "Watched on 2026-11-03. Rated 3.5/5.",
+        "tr": "2026-11-03 tarihinde izlendi. Puan: 3.5/5."
+      },
+      "rating": "3.5/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "queen-at-sea-2026",
+      "type": "film",
+      "title": {
+        "en": "Queen at Sea",
+        "tr": "Kraliçe Zor Durumda"
+      },
+      "creator": "Lance Hammer",
+      "country": "unitedKingdom",
+      "countryLabel": {
+        "en": "United Kingdom",
+        "tr": "Birleşik Krallık"
+      },
+      "coverUrl": "https://m.media-amazon.com/images/M/MV5BNjg2Yzg1OTUtYTE4Ni00NGEyLWEwMzUtNDBmM2Q0ZTY4NWEwXkEyXkFqcGc%40._V1_.jpg",
+      "letterboxdUrl": "https://boxd.it/h5tEOp",
+      "year": "2026",
+      "watchedDate": "2026-10-31",
+      "note": {
+        "en": "Watched on 2026-10-31. Rated 4/5.",
+        "tr": "2026-10-31 tarihinde izlendi. Puan: 4/5."
+      },
+      "rating": "4/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "fatherland-2026",
+      "type": "film",
+      "title": {
+        "en": "Fatherland",
+        "tr": "Ata Yurdu"
+      },
+      "creator": "Paweł Pawlikowski",
+      "country": "poland",
+      "countryLabel": {
+        "en": "Poland",
+        "tr": "Polonya"
+      },
+      "coverUrl": "https://www.impawards.com/intl/poland/2026/posters/fatherland_xxlg.jpg",
+      "letterboxdUrl": "https://boxd.it/gWnLj1",
+      "year": "2026",
+      "watchedDate": "2026-10-24",
+      "note": {
+        "en": "Watched on 2026-10-24. Rated 3.5/5.",
+        "tr": "2026-10-24 tarihinde izlendi. Puan: 3.5/5."
+      },
+      "rating": "3.5/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ]
+      }
+    },
+    {
+      "id": "you-can-see-everything-2026",
+      "type": "film",
+      "title": {
+        "en": "You Can See Everything",
+        "tr": "Her Şey Ortada"
+      },
+      "creator": "Nathan Fielder, Lance Oppenheim",
+      "country": "unitedStates",
+      "countryLabel": {
+        "en": "United States",
+        "tr": "Amerika Birleşik Devletleri"
+      },
+      "coverUrl": "https://static.boxofficeturkiye.com/movie/poster/300x429/27/2018627-82006574.jpg",
+      "letterboxdUrl": "https://boxd.it/gTCSSZ",
+      "year": "2026",
+      "watchedDate": "2026-10-21",
+      "note": {
+        "en": "Watched on 2026-10-21. Rated 4/5.",
+        "tr": "2026-10-21 tarihinde izlendi. Puan: 4/5."
+      },
+      "rating": "4/5",
+      "essay": {
+        "en": "<h3>Diary Note</h3><p>I watched this movie before I started writing long-form notes on films. I am keeping this entry as a memory marker in my viewing journey.</p>",
+        "tr": "<h3>Gunluk Notu</h3><p>Bu filmi filmler uzerine uzun notlar tutmaya baslamadan once izlemistim. Bu kaydi izleme yolculugumun bir hafiza izi olarak koruyorum.</p>"
+      },
+      "quotes": {
+        "en": [],
+        "tr": []
+      },
+      "tags": {
+        "en": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
+        ],
+        "tr": [
+          "letterboxd",
+          "diary",
+          "unknown",
+          "2026"
         ]
       }
     },

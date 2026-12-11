@@ -368,11 +368,7 @@ def _write_outputs(dataset: Dict[str, Any]) -> None:
     )
 
 
-def run_generators(letterboxd_export_dir: Optional[Path], skip_auto: bool) -> None:
-    if skip_auto:
-        _log("Skipping auto generators (--skip-auto).")
-        return
-
+def run_generators(letterboxd_export_dir: Optional[Path]) -> None:
     python_bin = ROOT / ".venv" / "bin" / "python"
     python_exe = str(python_bin if python_bin.exists() else Path(sys.executable))
 
@@ -392,10 +388,16 @@ def run_generators(letterboxd_export_dir: Optional[Path], skip_auto: bool) -> No
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build unified site data from auto imports and manual edits.")
-    parser.add_argument(
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
         "--skip-auto",
         action="store_true",
         help="Skip running auto generators and only merge existing outputs with manual data.",
+    )
+    mode.add_argument(
+        "--bookclub-only",
+        action="store_true",
+        help="Rebuild the book club CSV and refresh the site using the existing book and film imports.",
     )
     parser.add_argument(
         "--no-zip-import",
@@ -404,17 +406,19 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    use_zip = not args.no_zip_import
+    if args.bookclub_only:
+        generator = ROOT / "tools" / "generators" / "generate_bookclub_dataset.py"
+        subprocess.run([sys.executable, str(generator)], cwd=ROOT, check=True)
+    elif not args.skip_auto:
+        use_zip = not args.no_zip_import
+        goodreads_csv = resolve_goodreads_csv(use_zip=use_zip)
+        if goodreads_csv and goodreads_csv.resolve() != GOODREADS_TARGET_CSV.resolve():
+            GOODREADS_TARGET_CSV.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(goodreads_csv, GOODREADS_TARGET_CSV)
+            _log(f"Synced Goodreads file to {GOODREADS_TARGET_CSV.name}")
 
-    goodreads_csv = resolve_goodreads_csv(use_zip=use_zip)
-    if goodreads_csv and goodreads_csv.resolve() != GOODREADS_TARGET_CSV.resolve():
-        GOODREADS_TARGET_CSV.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(goodreads_csv, GOODREADS_TARGET_CSV)
-        _log(f"Synced Goodreads file to {GOODREADS_TARGET_CSV.name}")
-
-    letterboxd_export_dir = resolve_letterboxd_export_dir(use_zip=use_zip)
-
-    run_generators(letterboxd_export_dir=letterboxd_export_dir, skip_auto=args.skip_auto)
+        letterboxd_export_dir = resolve_letterboxd_export_dir(use_zip=use_zip)
+        run_generators(letterboxd_export_dir)
 
     dataset = build_unified_dataset()
     _write_outputs(dataset)
